@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T13:00:12+01:00",
+  "generated_at": "2026-12-18T12:50:22+01:00",
   "timezone": "Europe/Stockholm",
-  "count": 150,
+  "count": 152,
   "deals": [
     {
       "name": "D-Link AQUILA PRO AI M60 AX6000 Wi-Fi 6 mesh-router",
@@ -10,7 +10,7 @@
       "was_price_sek": 1999,
       "discount_note": "~70% off (599 vs 1999 SEK)",
       "url": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/mesh-routers/d-link-aquila-pro-ai-m60-ax6000-wi-fi-6-mesh-router/p-4561052/",
-      "caveat": "POWER price (campaign 7/12-3/1); web stock 96",
+      "caveat": "POWER price (campaign 7/12-3/1); web stock 24",
       "category": "computers",
       "image": null,
       "pricecheck": {
@@ -26,7 +26,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=8426213#statistics",
         "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -36,7 +36,7 @@
       "was_price_sek": 990,
       "discount_note": "~65% off (348 vs 990 SEK)",
       "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-vibe-flex-2-true-wireless-horlurar-svart/p-3589657/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 3156",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 3023",
       "category": "electronics",
       "image": "images/pw-jbl-vibe-flex-2-true-wireless-horlurar-svart.jpg",
       "pricecheck": {
@@ -52,7 +52,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14459996#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -62,7 +62,7 @@
       "was_price_sek": 690,
       "discount_note": "~64% off (249 vs 690 SEK)",
       "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/philips-tat2100-true-wireless-horlurar-svart/p-4258612/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 129",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 55",
       "category": "electronics",
       "image": "images/pw-philips-tat2100-true-wireless-horlurar-svart.jpg",
       "pricecheck": {
@@ -78,7 +78,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16366360#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -88,7 +88,7 @@
       "was_price_sek": 5999,
       "discount_note": "~63% off (2199 vs 5999 SEK)",
       "url": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/rakapparater/braun-series-9-sport-9110s-f1-rakapparat/p-4519536/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 204",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 7",
       "category": "household",
       "image": "images/pw-braun-series-9-sport-9110s-f1-rakapparat.jpg",
       "pricecheck": {
@@ -104,7 +104,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16966975#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -114,7 +114,7 @@
       "was_price_sek": 2899,
       "discount_note": "~62% off (1099 vs 2899 SEK)",
       "url": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/rakapparater/braun-series-7-72-n1000sf1-rakapparat/p-4519538/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 463",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 219",
       "category": "household",
       "image": "images/pw-braun-series-7-72-n1000sf1-rakapparat.jpg",
       "pricecheck": {
@@ -130,111 +130,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=2776838#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Live 770 trådlösa Over-Ear brusreducerande hörlurar, svart",
-      "shop": "POWER",
-      "price_sek": 790,
-      "was_price_sek": 1990,
-      "discount_note": "~60% off (790 vs 1990 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/traadlosa-horlurar/jbl-live-770-traadlosa-over-ear-brusreducerande-horlurar-svart/p-2590644/",
-      "caveat": "POWER price (campaign 16/11-13/12); web stock 339",
-      "category": "electronics",
-      "image": "images/pw-jbl-live-770-tradlosa-over-ear-brusreducerande-horlurar-svar.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 1990,
-        "market_low_30d": 990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 60.3,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=11992082#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "LG NS20A soundbar, svart",
-      "shop": "POWER",
-      "price_sek": 1090,
-      "was_price_sek": 2499,
-      "discount_note": "~56% off (1090 vs 2499 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/soundbars/lg-ns20a-soundbar-svart/p-4231978/",
-      "caveat": "POWER price (campaign 23/11-13/12); web stock 68",
-      "category": "electronics",
-      "image": "images/pw-lg-ns20a-soundbar-svart.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 2499,
-        "market_low_30d": 2499,
-        "pre_hike_price": 1190,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-18",
-        "sale_start": "2026-11-23",
-        "real_discount_pct": 8.4,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15172869#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "LG P4Y5EYW6WY tvättmaskin",
-      "shop": "POWER",
-      "price_sek": 4999,
-      "was_price_sek": 10999,
-      "discount_note": "~55% off (4999 vs 10999 SEK)",
-      "url": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/lg-p4y5eyw6wy-tvattmaskin/p-2150419/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 879",
-      "category": "household",
-      "image": "images/pw-lg-p4y5eyw6wy-tvattmaskin.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 10999,
-        "market_low_30d": 10999,
-        "pre_hike_price": 4999,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-19",
-        "sale_start": "2026-11-27",
-        "real_discount_pct": 0.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=11715991#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "ASUS USB-BE92 Nano WiFi 7 USB-nätverksadapter",
-      "shop": "POWER",
-      "price_sek": 399,
-      "was_price_sek": 890,
-      "discount_note": "~55% off (399 vs 890 SEK)",
-      "url": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/usb-natverkskort/asus-usb-be92-nano-wifi-7-usb-natverksadapter/p-4247713/",
-      "caveat": "POWER price (campaign 27/11-20/12); web stock 49",
-      "category": "computers",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 890,
-        "market_low_30d": 399,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-27",
-        "real_discount_pct": 55.2,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14567240#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -244,7 +140,7 @@
       "was_price_sek": 2190,
       "discount_note": "~55% off (990 vs 2190 SEK)",
       "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-live-buds-3-true-wireless-brusreducerande-horlurar-svarta/p-3334531/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 105",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 75",
       "category": "electronics",
       "image": "images/pw-jbl-live-buds-3-true-wireless-brusreducerande-horlurar-svart.jpg",
       "pricecheck": {
@@ -260,7 +156,59 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13526966#statistics",
         "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG P4Y5EYW6WY tvättmaskin",
+      "shop": "POWER",
+      "price_sek": 4999,
+      "was_price_sek": 10999,
+      "discount_note": "~55% off (4999 vs 10999 SEK)",
+      "url": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/lg-p4y5eyw6wy-tvattmaskin/p-2150419/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 696",
+      "category": "household",
+      "image": "images/pw-lg-p4y5eyw6wy-tvattmaskin.jpg",
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 10999,
+        "market_low_30d": 10999,
+        "pre_hike_price": 4999,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-19",
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=11715991#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "ASUS USB-BE92 Nano WiFi 7 USB-nätverksadapter",
+      "shop": "POWER",
+      "price_sek": 399,
+      "was_price_sek": 890,
+      "discount_note": "~55% off (399 vs 890 SEK)",
+      "url": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/usb-natverkskort/asus-usb-be92-nano-wifi-7-usb-natverksadapter/p-4247713/",
+      "caveat": "POWER price (campaign 27/11-20/12); web stock 22",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 890,
+        "market_low_30d": 399,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 55.2,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14567240#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -270,7 +218,7 @@
       "was_price_sek": 1490,
       "discount_note": "~54% off (679 vs 1490 SEK)",
       "url": "https://www.power.se/koksapparater/koksmaskiner-och-mixer/stavmixer/obh-nordica-infinyforce-pro-stavmixer/p-1885599/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 546",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 143",
       "category": "household",
       "image": "images/pw-obh-nordica-infinyforce-pro-stavmixer.jpg",
       "pricecheck": {
@@ -286,33 +234,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=7269438#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Boombox 3 Bluetooth-högtalare, svart",
-      "shop": "POWER",
-      "price_sek": 2989,
-      "was_price_sek": 6490,
-      "discount_note": "~54% off (2989 vs 6490 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/traadlosa-hogtalare/bluetooth-hogtalare/jbl-boombox-3-bluetooth-hogtalare-svart/p-1509243/",
-      "caveat": "POWER price (campaign 16/11-13/12); web stock 599",
-      "category": "electronics",
-      "image": "images/pw-jbl-boombox-3-bluetooth-hogtalare-svart.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 6490,
-        "market_low_30d": 2990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 53.9,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=5949143#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -322,7 +244,7 @@
       "was_price_sek": 11999,
       "discount_note": "~54% off (5499 vs 11999 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/inbyggnadsugnar/aeg-5000-serien-tu5pb40xsb-inbyggnadsugn/p-4037296/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 536",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 270",
       "category": "household",
       "image": "images/pw-aeg-5000-serien-tu5pb40xsb-inbyggnadsugn.jpg",
       "pricecheck": {
@@ -338,7 +260,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14621951#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -348,7 +270,7 @@
       "was_price_sek": 14990,
       "discount_note": "~53% off (6990 vs 14990 SEK)",
       "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/robotdammsugare/roborock-saros-20-robotdammsugare/p-4235778/",
-      "caveat": "POWER price (campaign 1/12-24/12); web stock 1807",
+      "caveat": "POWER price (campaign 1/12-24/12); web stock 689",
       "category": "household",
       "image": "images/pw-roborock-saros-20-robotdammsugare.jpg",
       "pricecheck": {
@@ -364,7 +286,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16030637#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -374,7 +296,7 @@
       "was_price_sek": 1499,
       "discount_note": "~53% off (699 vs 1499 SEK)",
       "url": "https://www.power.se/mobil-och-foto/smartwatch-och-wearables/smartwatch/triacle-legacy-one-fitness-smartwatch-special-edition-paket-med-extra-nylonarmband-guld/p-3272305/",
-      "caveat": "POWER price (campaign 27/11-20/12); web stock 1338",
+      "caveat": "POWER price (campaign 27/11-20/12); web stock 1176",
       "category": "electronics",
       "image": "images/pw-triacle-legacy-one-fitness-smartwatch-special-edition-paket-.jpg",
       "pricecheck": {
@@ -390,7 +312,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13806493#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Kenwood KAX700PL spiralizer-fäste",
+      "shop": "POWER",
+      "price_sek": 699,
+      "was_price_sek": 1499,
+      "discount_note": "~53% off (699 vs 1499 SEK)",
+      "url": "https://www.power.se/koksapparater/koksmaskiner-och-mixer/tillbehor-till-koksmaskiner/kenwood-kax700pl-spiralizer-faste/p-1307210/",
+      "caveat": "POWER price (campaign 14/12-31/12); web stock 8",
+      "category": "household",
+      "image": "images/pw-kenwood-kax700pl-spiralizer-faste.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -400,7 +348,7 @@
       "was_price_sek": 18899,
       "discount_note": "~52% off (8999 vs 18899 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/inbyggnadsugnar/siemens-iq300-hr572gbs3-inbyggnadsugn/p-3409331/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 209",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 135",
       "category": "household",
       "image": "images/pw-siemens-iq300-hr572gbs3-inbyggnadsugn.jpg",
       "pricecheck": {
@@ -416,59 +364,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14453081#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Tune Buds 2 True Wireless hörlurar, svart",
-      "shop": "POWER",
-      "price_sek": 490,
-      "was_price_sek": 990,
-      "discount_note": "~51% off (490 vs 990 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-tune-buds-2-true-wireless-horlurar-svart/p-3637806/",
-      "caveat": "POWER price (campaign 16/11-13/12); web stock 107",
-      "category": "electronics",
-      "image": "images/pw-jbl-tune-buds-2-true-wireless-horlurar-svart.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 990,
-        "market_low_30d": 541,
-        "pre_hike_price": 590,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-06",
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 16.9,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13853510#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Tune Flex 2 True Wireless hörlurar, svart",
-      "shop": "POWER",
-      "price_sek": 490,
-      "was_price_sek": 990,
-      "discount_note": "~51% off (490 vs 990 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-tune-flex-2-true-wireless-horlurar-svart/p-3637815/",
-      "caveat": "POWER price (campaign 16/11-13/12); web stock 27",
-      "category": "electronics",
-      "image": "images/pw-jbl-tune-flex-2-true-wireless-horlurar-svart.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 990,
-        "market_low_30d": 390,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 50.5,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13835437#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -478,7 +374,7 @@
       "was_price_sek": 990,
       "discount_note": "~51% off (490 vs 990 SEK)",
       "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-vibe-beam-2-true-wireless-horlurar-svart/p-3589651/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 2042",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 1851",
       "category": "electronics",
       "image": "images/pw-jbl-vibe-beam-2-true-wireless-horlurar-svart.jpg",
       "pricecheck": {
@@ -494,7 +390,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14467616#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -504,7 +400,7 @@
       "was_price_sek": 990,
       "discount_note": "~51% off (490 vs 990 SEK)",
       "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-vibe-flex-2-true-wireless-horlurar-vita/p-3589658/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 915",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 859",
       "category": "electronics",
       "image": "images/pw-jbl-vibe-flex-2-true-wireless-horlurar-vita.jpg",
       "pricecheck": {
@@ -520,137 +416,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14467616#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "LG P4Y5VRP6J tvätt/tork",
-      "shop": "POWER",
-      "price_sek": 6999,
-      "was_price_sek": 13999,
-      "discount_note": "~50% off (6999 vs 13999 SEK)",
-      "url": "https://www.power.se/vitvaror/tvatt-och-torkning/kombinerad-tvattmaskin-med-torktumlare/lg-p4y5vrp6j-tvatttork/p-2150423/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 74",
-      "category": "household",
-      "image": "images/pw-lg-p4y5vrp6j-tvatt-tork.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 13999,
-        "market_low_30d": 13999,
-        "pre_hike_price": 6999,
-        "pre_hike_month": "september",
-        "hike_date": "2026-09-28",
-        "sale_start": "2026-11-27",
-        "real_discount_pct": 0.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=11990441#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Electrolux 600-serien ESS48310UX diskmaskin",
-      "shop": "POWER",
-      "price_sek": 4999,
-      "was_price_sek": 9999,
-      "discount_note": "~50% off (4999 vs 9999 SEK)",
-      "url": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/electrolux-600-serien-ess48310ux-diskmaskin/p-2166690/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 78",
-      "category": "household",
-      "image": "images/pw-electrolux-600-serien-ess48310ux-diskmaskin.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 9999,
-        "market_low_30d": 9999,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 50.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=10525606#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Sennheiser Accentum Wireless brusreducerande hörlurar, svart",
-      "shop": "POWER",
-      "price_sek": 990,
-      "was_price_sek": 1990,
-      "discount_note": "~50% off (990 vs 1990 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/traadlosa-horlurar/sennheiser-accentum-wireless-brusreducerande-horlurar-svart/p-2651729/",
-      "caveat": "POWER price (campaign 1/12-24/12); web stock 437",
-      "category": "electronics",
-      "image": "images/pw-sennheiser-accentum-wireless-brusreducerande-horlurar-svart.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 1990,
-        "market_low_30d": 1111,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 50.3,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=12319359#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JLab JBuds ANC True Wireless hörlurar",
-      "shop": "POWER",
-      "price_sek": 349,
-      "was_price_sek": 699,
-      "discount_note": "~50% off (349 vs 699 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jlab-jbuds-anc-true-wireless-horlurar/p-2908740/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 1191",
-      "category": "electronics",
-      "image": "images/pw-jlab-jbuds-anc-true-wireless-horlurar.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 699,
-        "market_low_30d": 699,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-27",
-        "real_discount_pct": 50.1,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13340100#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Bosch BCS611P4A Unlimited 6 skaftdammsugare",
-      "shop": "POWER",
-      "price_sek": 1999,
-      "was_price_sek": 3999,
-      "discount_note": "~50% off (1999 vs 3999 SEK)",
-      "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/skaftdammsugare/bosch-bcs611p4a-unlimited-6-skaftdammsugare/p-1143261/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 448",
-      "category": "household",
-      "image": "images/pw-bosch-bcs611p4a-unlimited-6-skaftdammsugare.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 3999,
-        "market_low_30d": 3244,
-        "pre_hike_price": 1999,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-19",
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 0.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=5222976#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -660,7 +426,7 @@
       "was_price_sek": 2990,
       "discount_note": "~50% off (1490 vs 2990 SEK)",
       "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/robotdammsugare/roborock-q7-tf-robotdammsugare-svart/p-3985977/",
-      "caveat": "POWER price (campaign 1/12-24/12); web stock 1436",
+      "caveat": "POWER price (campaign 1/12-24/12); web stock 1201",
       "category": "household",
       "image": "images/pw-roborock-q7-tf-robotdammsugare-svart.jpg",
       "pricecheck": {
@@ -676,7 +442,163 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14903319#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Sennheiser Accentum Wireless brusreducerande hörlurar, svart",
+      "shop": "POWER",
+      "price_sek": 990,
+      "was_price_sek": 1990,
+      "discount_note": "~50% off (990 vs 1990 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/horlurar/traadlosa-horlurar/sennheiser-accentum-wireless-brusreducerande-horlurar-svart/p-2651729/",
+      "caveat": "POWER price (campaign 1/12-24/12); web stock 381",
+      "category": "electronics",
+      "image": "images/pw-sennheiser-accentum-wireless-brusreducerande-horlurar-svart.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1990,
+        "market_low_30d": 1111,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 50.3,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=12319359#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "JLab JBuds ANC True Wireless hörlurar",
+      "shop": "POWER",
+      "price_sek": 349,
+      "was_price_sek": 699,
+      "discount_note": "~50% off (349 vs 699 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jlab-jbuds-anc-true-wireless-horlurar/p-2908740/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 1121",
+      "category": "electronics",
+      "image": "images/pw-jlab-jbuds-anc-true-wireless-horlurar.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 699,
+        "market_low_30d": 699,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 50.1,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13340100#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Electrolux 600-serien ESS48310UX diskmaskin",
+      "shop": "POWER",
+      "price_sek": 4999,
+      "was_price_sek": 9999,
+      "discount_note": "~50% off (4999 vs 9999 SEK)",
+      "url": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/electrolux-600-serien-ess48310ux-diskmaskin/p-2166690/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 68",
+      "category": "household",
+      "image": "images/pw-electrolux-600-serien-ess48310ux-diskmaskin.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 9999,
+        "market_low_30d": 9999,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=10525606#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG 75\" 4K NANOCELL TV 75NANO8EA6A",
+      "shop": "POWER",
+      "price_sek": 6490,
+      "was_price_sek": 12999,
+      "discount_note": "~50% off (6490 vs 12999 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/tv/lg-75-4k-nanocell-tv-75nano8ea6a/p-4126348/",
+      "caveat": "POWER price (Kampanjen gäller endast 18/12); web stock 19",
+      "category": "electronics",
+      "image": "images/pw-lg-75-4k-nanocell-tv-75nano8ea6a.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 12999,
+        "market_low_30d": 12999,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-18",
+        "real_discount_pct": 50.1,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16110577#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG P4Y5VRP6J tvätt/tork",
+      "shop": "POWER",
+      "price_sek": 6999,
+      "was_price_sek": 13999,
+      "discount_note": "~50% off (6999 vs 13999 SEK)",
+      "url": "https://www.power.se/vitvaror/tvatt-och-torkning/kombinerad-tvattmaskin-med-torktumlare/lg-p4y5vrp6j-tvatttork/p-2150423/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 231",
+      "category": "household",
+      "image": "images/pw-lg-p4y5vrp6j-tvatt-tork.jpg",
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 13999,
+        "market_low_30d": 13999,
+        "pre_hike_price": 6999,
+        "pre_hike_month": "september",
+        "hike_date": "2026-09-28",
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=11990441#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Bosch BCS611P4A Unlimited 6 skaftdammsugare",
+      "shop": "POWER",
+      "price_sek": 1999,
+      "was_price_sek": 3999,
+      "discount_note": "~50% off (1999 vs 3999 SEK)",
+      "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/skaftdammsugare/bosch-bcs611p4a-unlimited-6-skaftdammsugare/p-1143261/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 385",
+      "category": "household",
+      "image": "images/pw-bosch-bcs611p4a-unlimited-6-skaftdammsugare.jpg",
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 3999,
+        "market_low_30d": 3244,
+        "pre_hike_price": 1999,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-19",
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=5222976#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -686,7 +608,7 @@
       "was_price_sek": 2998,
       "discount_note": "~50% off (1499 vs 2998 SEK)",
       "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/skaftdammsugare/point-cruise-skaftdammsugare/p-2862383/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 1889",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 1748",
       "category": "household",
       "image": "images/pw-point-cruise-skaftdammsugare.jpg",
       "pricecheck": {
@@ -702,7 +624,7 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -712,7 +634,7 @@
       "was_price_sek": 5999,
       "discount_note": "~50% off (2999 vs 5999 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/inbyggnadsugnar/beko-b100-pbim13001b-inbyggnadsugn/p-4092477/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 152",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 112",
       "category": "household",
       "image": "images/pw-beko-b100-pbim13001b-inbyggnadsugn.jpg",
       "pricecheck": {
@@ -728,33 +650,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15336826#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Braun Series 5 52-B1000S rakapparat",
-      "shop": "POWER",
-      "price_sek": 699,
-      "was_price_sek": 1399,
-      "discount_note": "~50% off (699 vs 1399 SEK)",
-      "url": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/rakapparater/braun-series-5-52-b1000s-rakapparat/p-4121263/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 176",
-      "category": "household",
-      "image": "images/pw-braun-series-5-52-b1000s-rakapparat.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "low",
-        "history_url": null,
-        "reason": "uncertain_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -764,7 +660,7 @@
       "was_price_sek": 2490,
       "discount_note": "~48% off (1290 vs 2490 SEK)",
       "url": "https://www.power.se/tv-och-ljud/soundbars/jbl-bar-20-mk2-all-in-one-soundbar/p-1768912/",
-      "caveat": "POWER price (campaign 5/12-31/12); web stock 495",
+      "caveat": "POWER price (campaign 5/12-31/12); web stock 409",
       "category": "electronics",
       "image": "images/pw-jbl-bar-2-0-mk2-all-in-one-soundbar.jpg",
       "pricecheck": {
@@ -780,59 +676,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=7468421#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Bosch Serie 4 SMV4HVX14E integrerad diskmaskin",
-      "shop": "POWER",
-      "price_sek": 4999,
-      "was_price_sek": 9499,
-      "discount_note": "~47% off (4999 vs 9499 SEK)",
-      "url": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hvx14e-integrerad-diskmaskin/p-4269230/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 290",
-      "category": "household",
-      "image": "images/pw-bosch-serie-4-smv4hvx14e-integrerad-diskmaskin.jpg",
-      "pricecheck": {
-        "status": "suspect",
-        "store_low_30d": 5999,
-        "market_low_30d": 5999,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": null,
-        "confidence": "medium",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13556849#statistics",
-        "reason": "medium_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JLab GO Pods ANC True Wireless hörlurar, svart",
-      "shop": "POWER",
-      "price_sek": 290,
-      "was_price_sek": 549,
-      "discount_note": "~47% off (290 vs 549 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jlab-go-pods-anc-true-wireless-horlurar-svart/p-4089973/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 1669",
-      "category": "electronics",
-      "image": "images/pw-jlab-go-pods-anc-true-wireless-horlurar-svart.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 549,
-        "market_low_30d": 496,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-27",
-        "real_discount_pct": 47.2,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14679262#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -842,7 +686,7 @@
       "was_price_sek": 7488,
       "discount_note": "~47% off (3990 vs 7488 SEK)",
       "url": "https://www.power.se/hushaall-och-tradgaard/rengoring-och-dammsugning/robotdammsugare/roborock-qrevo-2-pro-robotdammsugare/p-4302507/",
-      "caveat": "POWER price (campaign 1/12-24/12); web stock 255",
+      "caveat": "POWER price (campaign 1/12-24/12); web stock 909",
       "category": "household",
       "image": null,
       "pricecheck": {
@@ -858,7 +702,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16964950#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -868,7 +712,7 @@
       "was_price_sek": 9499,
       "discount_note": "~47% off (4999 vs 9499 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/spisar/keramisk-spisar/electrolux-500-serien-lkr64005sw-keramisk-spis/p-3524144/",
-      "caveat": "POWER price (campaign 26/11-24/12); web stock 288",
+      "caveat": "POWER price (campaign 26/11-24/12); web stock 270",
       "category": "household",
       "image": "images/pw-electrolux-500-serien-lkr64005sw-keramisk-spis.jpg",
       "pricecheck": {
@@ -884,7 +728,59 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "JLab GO Pods ANC True Wireless hörlurar, svart",
+      "shop": "POWER",
+      "price_sek": 290,
+      "was_price_sek": 549,
+      "discount_note": "~47% off (290 vs 549 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jlab-go-pods-anc-true-wireless-horlurar-svart/p-4089973/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 1557",
+      "category": "electronics",
+      "image": "images/pw-jlab-go-pods-anc-true-wireless-horlurar-svart.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 549,
+        "market_low_30d": 496,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 47.2,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14679262#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Bosch Serie 4 SMV4HVX14E integrerad diskmaskin",
+      "shop": "POWER",
+      "price_sek": 4999,
+      "was_price_sek": 9499,
+      "discount_note": "~47% off (4999 vs 9499 SEK)",
+      "url": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hvx14e-integrerad-diskmaskin/p-4269230/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 235",
+      "category": "household",
+      "image": "images/pw-bosch-serie-4-smv4hvx14e-integrerad-diskmaskin.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 9499,
+        "market_low_30d": 7485,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 47.4,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15876998#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -894,7 +790,7 @@
       "was_price_sek": 7499,
       "discount_note": "~47% off (3999 vs 7499 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/inbyggnadsugnar/gorenje-advanced-line-bop9636b-inbyggnadsugn/p-2063970/",
-      "caveat": "POWER price (campaign 27/11-24/12); web stock 230",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 115",
       "category": "household",
       "image": "images/pw-gorenje-advanced-line-bop9636b-inbyggnadsugn.jpg",
       "pricecheck": {
@@ -910,7 +806,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=11884922#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -920,7 +816,7 @@
       "was_price_sek": 29999,
       "discount_note": "~47% off (15999 vs 29999 SEK)",
       "url": "https://www.power.se/vitvaror/matlagning/inbyggnadsugnar/aeg-8000-serien-tp8sb73xat-inbyggnadsugn/p-4037301/",
-      "caveat": "POWER price (campaign 30/11-24/12); web stock 149",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 147",
       "category": "household",
       "image": "images/pw-aeg-8000-serien-tp8sb73xat-inbyggnadsugn.jpg",
       "pricecheck": {
@@ -936,33 +832,59 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14602362#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Samsung HW-Q995F soundbar med subwoofer (2025)",
+      "name": "Electrolux 700 Series ERC4ME39X kylskåp",
       "shop": "POWER",
-      "price_sek": 8990,
-      "was_price_sek": 16990,
-      "discount_note": "~47% off (8990 vs 16990 SEK)",
-      "url": "https://www.power.se/tv-och-ljud/soundbars/samsung-hw-q995f-soundbar-med-subwoofer-2025/p-4053178/",
-      "caveat": "POWER price (campaign 7/12-31/12); web stock 21",
-      "category": "electronics",
-      "image": "images/pw-samsung-hw-q995f-soundbar-med-subwoofer-2025.jpg",
+      "price_sek": 6999,
+      "was_price_sek": 12999,
+      "discount_note": "~46% off (6999 vs 12999 SEK)",
+      "url": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/electrolux-700-series-erc4me39x-kylskaap/p-2671372/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 45",
+      "category": "household",
+      "image": "images/pw-electrolux-700-series-erc4me39x-kylskap.jpg",
       "pricecheck": {
         "status": "raised_before_sale",
-        "store_low_30d": 16990,
-        "market_low_30d": 9490,
-        "pre_hike_price": 8990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-12-07",
+        "store_low_30d": 12999,
+        "market_low_30d": 12999,
+        "pre_hike_price": 6999,
+        "pre_hike_month": "september",
+        "hike_date": "2026-09-28",
+        "sale_start": "2026-11-30",
         "real_discount_pct": 0.0,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14588257#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13144450#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Electrolux 700 Series ERC4ME39W kylskåp",
+      "shop": "POWER",
+      "price_sek": 6499,
+      "was_price_sek": 11999,
+      "discount_note": "~46% off (6499 vs 11999 SEK)",
+      "url": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/electrolux-700-series-erc4me39w-kylskaap/p-2671373/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 79",
+      "category": "household",
+      "image": "images/pw-electrolux-700-series-erc4me39w-kylskap.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "low",
+        "history_url": null,
+        "reason": "uncertain_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -972,7 +894,7 @@
       "was_price_sek": 3490,
       "discount_note": "~46% off (1899 vs 3490 SEK)",
       "url": "https://www.power.se/datorer-och-surfplattor/bildskarmar-och-monitorer/gamingskarm/samsung-essential-monitor-g3-g35h-24-full-hd-gamingskarm/p-4539342/",
-      "caveat": "POWER price (campaign 2/12-20/12); web stock 30",
+      "caveat": "POWER price (campaign 2/12-20/12); web stock 647",
       "category": "computers",
       "image": "images/pw-samsung-essential-monitor-g3-g35h-24-full-hd-gamingskarm.jpg",
       "pricecheck": {
@@ -988,33 +910,85 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=19850528#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Glorious Model O Wired 2 - Matte Black",
-      "shop": "Webhallen",
-      "price_sek": 134,
-      "was_price_sek": 779,
-      "discount_note": "~83% off (134 vs 779 SEK)",
-      "url": "https://www.webhallen.com/se/product/354728",
-      "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
-      "category": "computers",
-      "image": "images/wh-glorious-model-o-wired-2-matte-black.jpg",
+      "name": "Electrolux EDI612P84P torktumlare",
+      "shop": "POWER",
+      "price_sek": 5999,
+      "was_price_sek": 10999,
+      "discount_note": "~45% off (5999 vs 10999 SEK)",
+      "url": "https://www.power.se/vitvaror/tvatt-och-torkning/torktumlare/electrolux-edi612p84p-torktumlare/p-4120424/",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 201",
+      "category": "household",
+      "image": "images/pw-electrolux-edi612p84p-torktumlare.jpg",
       "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 269,
-        "market_low_30d": 269,
+        "status": "raised_before_sale",
+        "store_low_30d": 10999,
+        "market_low_30d": 5999,
+        "pre_hike_price": 5999,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-19",
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15153972#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "JLab JBuds Mini ANC True Wireless hörlurar, grafit",
+      "shop": "POWER",
+      "price_sek": 339,
+      "was_price_sek": 619,
+      "discount_note": "~45% off (339 vs 619 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jlab-jbuds-mini-anc-true-wireless-horlurar-grafit/p-4519241/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 712",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 619,
+        "market_low_30d": 619,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": 50.2,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 45.2,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=7256656#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16030055#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "JBL Vibe Buds 2 True Wireless hörlurar, svarta",
+      "shop": "POWER",
+      "price_sek": 490,
+      "was_price_sek": 890,
+      "discount_note": "~45% off (490 vs 890 SEK)",
+      "url": "https://www.power.se/tv-och-ljud/horlurar/true-wireless-horlurar/jbl-vibe-buds-2-true-wireless-horlurar-svarta/p-3589655/",
+      "caveat": "POWER price (campaign 27/11-24/12); web stock 1052",
+      "category": "electronics",
+      "image": "images/pw-jbl-vibe-buds-2-true-wireless-horlurar-svarta.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 890,
+        "market_low_30d": 768,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 44.9,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=12644349#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1040,33 +1014,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13390356#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Glorious GMMK 3 HE 75% Black - Pre-Built Nordic ISO - Hall Effect Fox",
-      "shop": "Webhallen",
-      "price_sek": 549,
-      "was_price_sek": 2199,
-      "discount_note": "~75% off (549 vs 2199 SEK)",
-      "url": "https://www.webhallen.com/se/product/374260",
-      "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
-      "category": "computers",
-      "image": "images/wh-glorious-gmmk-3-he-75-black-pre-built-nordic-iso-hall-effect.jpg",
-      "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 1099,
-        "market_low_30d": 699,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": 50.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13855617#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1092,85 +1040,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=6036023#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 98\" 98Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
-      "shop": "Webhallen",
-      "price_sek": 19990,
-      "was_price_sek": 79990,
-      "discount_note": "~75% off (19990 vs 79990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397741",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-tcl-98-98q6c-4k-qd-mini-led-144hz-google-tv.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 79990,
-        "market_low_30d": 27990,
-        "pre_hike_price": 22990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 13.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14930638#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Glorious Model D 2 Pro Wireless 4K/8K Polling - Black",
-      "shop": "Webhallen",
-      "price_sek": 319,
-      "was_price_sek": 1279,
-      "discount_note": "~75% off (319 vs 1279 SEK)",
-      "url": "https://www.webhallen.com/se/product/366182",
-      "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
-      "category": "computers",
-      "image": "images/wh-glorious-model-d-2-pro-wireless-4k-8k-polling-black.jpg",
-      "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 639,
-        "market_low_30d": 551,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": 50.1,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14291932#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Glorious Model O- - Svart",
-      "shop": "Webhallen",
-      "price_sek": 149,
-      "was_price_sek": 599,
-      "discount_note": "~75% off (149 vs 599 SEK)",
-      "url": "https://www.webhallen.com/se/product/305805",
-      "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
-      "category": "computers",
-      "image": "images/wh-glorious-model-o-svart.jpg",
-      "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 299,
-        "market_low_30d": 299,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": 50.2,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=5174202#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1196,85 +1066,59 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=12498263#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Glorious Model O 2 Pro Wireless 1K Polling - Black",
+      "name": "Glorious Model D 2 Pro Wireless 4K/8K Polling - Black",
       "shop": "Webhallen",
       "price_sek": 319,
       "was_price_sek": 1279,
       "discount_note": "~75% off (319 vs 1279 SEK)",
-      "url": "https://www.webhallen.com/se/product/366179",
+      "url": "https://www.webhallen.com/se/product/366182",
       "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
       "category": "computers",
-      "image": "images/wh-glorious-model-o-2-pro-wireless-1k-polling-black.jpg",
+      "image": "images/wh-glorious-model-d-2-pro-wireless-4k-8k-polling-black.jpg",
       "pricecheck": {
         "status": "inflated",
         "store_low_30d": 639,
-        "market_low_30d": 639,
+        "market_low_30d": 551,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
         "sale_start": "2026-12-07",
         "real_discount_pct": 50.1,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=12498251#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14291932#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "TCL 85\" 85Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
+      "name": "Glorious Model O 2 Pro Wireless 4K/8K Polling - Black",
       "shop": "Webhallen",
-      "price_sek": 14490,
-      "was_price_sek": 44990,
-      "discount_note": "~68% off (14490 vs 44990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397767",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-tcl-85-85q6c-4k-qd-mini-led-144hz-google-tv.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 44990,
-        "market_low_30d": 19990,
-        "pre_hike_price": 14990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 3.3,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14931928#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Glorious GMMK 3 75% Black - Pre-Built Nordic ISO - Fox Linear",
-      "shop": "Webhallen",
-      "price_sek": 499,
-      "was_price_sek": 1499,
-      "discount_note": "~67% off (499 vs 1499 SEK)",
-      "url": "https://www.webhallen.com/se/product/374255",
+      "price_sek": 404,
+      "was_price_sek": 1629,
+      "discount_note": "~75% off (404 vs 1629 SEK)",
+      "url": "https://www.webhallen.com/se/product/366181",
       "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
       "category": "computers",
-      "image": "images/1Pu0FXMcYcSdgtNzKhspgBZTP7_yu4mpj.jpg",
+      "image": "images/wh-glorious-model-o-2-pro-wireless-4k-8k-polling-black.jpg",
       "pricecheck": {
         "status": "inflated",
-        "store_low_30d": 599,
-        "market_low_30d": 599,
+        "store_low_30d": 814,
+        "market_low_30d": 814,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
         "sale_start": "2026-12-07",
-        "real_discount_pct": 16.7,
+        "real_discount_pct": 50.4,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13855605#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=12498270#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1284,75 +1128,23 @@
       "was_price_sek": 5999,
       "discount_note": "~67% off (1999 vs 5999 SEK)",
       "url": "https://www.webhallen.com/se/product/403553",
-      "caveat": "Webhallen campaign price until 2026-12-22; max 2 per customer",
+      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
       "category": "household",
       "image": "images/wh-wilfa-volo-automatisk-espressomaskin.jpg",
       "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 5999,
-        "market_low_30d": 2880,
+        "status": "inflated",
+        "store_low_30d": 1999,
+        "market_low_30d": 1870,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 66.7,
+        "sale_start": "2026-12-16",
+        "real_discount_pct": 0.0,
         "confidence": "high",
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13832396#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 55\" 55Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
-      "shop": "Webhallen",
-      "price_sek": 7490,
-      "was_price_sek": 19990,
-      "discount_note": "~63% off (7490 vs 19990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397744",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-tcl-55-55q6c-4k-qd-mini-led-144hz-google-tv.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 19990,
-        "market_low_30d": 6990,
-        "pre_hike_price": 7990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 6.3,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15291442#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Samsung 100\" TQ100QN80FUXXC / 4K / Neo QLED / 144 Hz / Smart TV",
-      "shop": "Webhallen",
-      "price_sek": 21990,
-      "was_price_sek": 59990,
-      "discount_note": "~63% off (21990 vs 59990 SEK)",
-      "url": "https://www.webhallen.com/se/product/390167",
-      "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-samsung-100-tq100qn80fuxxc-4k-neo-qled-144-hz-smart-tv.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 59990,
-        "market_low_30d": 24990,
-        "pre_hike_price": 24990,
-        "pre_hike_month": "november",
-        "hike_date": "2026-11-02",
-        "sale_start": "2026-12-02",
-        "real_discount_pct": 12.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16874343#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1378,59 +1170,59 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16499316#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "TCL 75\" 75Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
+      "name": "Bosch Serie 6 Dammsugare med påse",
       "shop": "Webhallen",
-      "price_sek": 12490,
-      "was_price_sek": 32990,
-      "discount_note": "~62% off (12490 vs 32990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397762",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-tcl-75-75q6c-4k-qd-mini-led-144hz-google-tv.jpg",
+      "price_sek": 1590,
+      "was_price_sek": 3899,
+      "discount_note": "~59% off (1590 vs 3899 SEK)",
+      "url": "https://www.webhallen.com/se/product/401291",
+      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-bosch-serie-6-dammsugare-med-pase.jpg",
       "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 32990,
-        "market_low_30d": 11990,
-        "pre_hike_price": 12990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 3.8,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14558020#statistics",
-        "reason": null,
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "low",
+        "history_url": null,
+        "reason": "uncertain_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "TCL 50\" 50Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
+      "name": "Philips i9000 Prestige XP9208/30 Rakapparat / 360° Flexibelt Huvud / Dual SteelPrecision / PowerAdapt-sensor / Våt & Torr / Quic",
       "shop": "Webhallen",
-      "price_sek": 6990,
-      "was_price_sek": 17990,
-      "discount_note": "~61% off (6990 vs 17990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397747",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-tcl-50-50q6c-4k-qd-mini-led-144hz-google-tv.jpg",
+      "price_sek": 1999,
+      "was_price_sek": 4790,
+      "discount_note": "~58% off (1999 vs 4790 SEK)",
+      "url": "https://www.webhallen.com/se/product/399963",
+      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-philips-i9000-prestige-xp9208-30-rakapparat-360-flexibelt-hu.png",
       "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 17990,
-        "market_low_30d": 6701,
-        "pre_hike_price": 7490,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 6.7,
+        "status": "ok",
+        "store_low_30d": 4790,
+        "market_low_30d": 1999,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 58.3,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15567717#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14523510#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1456,59 +1248,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15283194#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "LG Soundbar NS90TY + LG SPT8-S",
-      "shop": "Webhallen",
-      "price_sek": 4990,
-      "was_price_sek": 10990,
-      "discount_note": "~55% off (4990 vs 10990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397801",
-      "caveat": "Webhallen campaign price until 2027-01-03; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-lg-soundbar-ns90ty-lg-spt8-s.jpg",
-      "pricecheck": {
-        "status": "suspect",
-        "store_low_30d": 4290,
-        "market_low_30d": 4290,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": null,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13546012#statistics",
-        "reason": "other_variant",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Live Buds 4 - Black",
-      "shop": "Webhallen",
-      "price_sek": 990,
-      "was_price_sek": 2190,
-      "discount_note": "~55% off (990 vs 2190 SEK)",
-      "url": "https://www.webhallen.com/se/product/397154",
-      "caveat": "Webhallen campaign price until 2026-12-13; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-jbl-live-buds-4-black.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 2190,
-        "market_low_30d": 1490,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 54.8,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16586012#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1534,111 +1274,33 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "OBH Nordica Dual Easy Fry AG901NS0 Airfryer 8,3L",
-      "shop": "Webhallen",
-      "price_sek": 1199,
-      "was_price_sek": 2690,
-      "discount_note": "~55% off (1199 vs 2690 SEK)",
-      "url": "https://www.webhallen.com/se/product/385689",
-      "caveat": "Webhallen campaign price until 2026-12-28; max 2 per customer",
-      "category": "household",
-      "image": "images/wh-obh-nordica-dual-easy-fry-ag901ns0-airfryer-8-3l.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 2690,
-        "market_low_30d": 1099,
-        "pre_hike_price": 1190,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-26",
-        "sale_start": "2026-12-01",
-        "real_discount_pct": -0.8,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15426335#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Live Beam 4 - Blue",
-      "shop": "Webhallen",
-      "price_sek": 990,
-      "was_price_sek": 2100,
-      "discount_note": "~53% off (990 vs 2100 SEK)",
-      "url": "https://www.webhallen.com/se/product/395584",
-      "caveat": "Webhallen campaign price until 2026-12-13; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-jbl-live-beam-4-blue.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 2100,
-        "market_low_30d": 1490,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 52.9,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16586752#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Keychron K3v3 RGB Aluminium Hot Swap QMK Keychron Low Profile 2.0 Red",
+      "name": "Keychron K3v3 RGB Aluminium Hot Swap QMK Keychron Low Profile 2.0 Brown",
       "shop": "Webhallen",
       "price_sek": 699,
       "was_price_sek": 1499,
       "discount_note": "~53% off (699 vs 1499 SEK)",
-      "url": "https://www.webhallen.com/se/product/385944",
+      "url": "https://www.webhallen.com/se/product/385941",
       "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
       "category": "computers",
       "image": "images/wh-keychron-k3v3-rgb-aluminium-hot-swap-qmk-keychron-low-profil.jpg",
       "pricecheck": {
-        "status": "raised_before_sale",
+        "status": "ok",
         "store_low_30d": 1499,
         "market_low_30d": 990,
-        "pre_hike_price": 699,
-        "pre_hike_month": "september",
-        "hike_date": "2026-09-29",
-        "sale_start": "2026-12-02",
-        "real_discount_pct": 0.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14583541#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "LG 55\" 55QNED86B6B / 4K / QNED / 144Hz / Smart Tv (2026)",
-      "shop": "Webhallen",
-      "price_sek": 7990,
-      "was_price_sek": 16990,
-      "discount_note": "~53% off (7990 vs 16990 SEK)",
-      "url": "https://www.webhallen.com/se/product/398532",
-      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-lg-55-55qned86b6b-4k-qned-144hz-smart-tv-2026.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 16990,
-        "market_low_30d": 9439,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 53.0,
+        "sale_start": "2026-12-02",
+        "real_discount_pct": 53.4,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=17028657#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14583503#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1664,33 +1326,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=6477445#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "TCL 65\" 65Q6C / 4K / QD-Mini-LED / 144Hz / Google Tv",
+      "name": "LG 55\" 55QNED86B6B / 4K / QNED / 144Hz / Smart Tv (2026)",
       "shop": "Webhallen",
-      "price_sek": 9490,
-      "was_price_sek": 19990,
-      "discount_note": "~53% off (9490 vs 19990 SEK)",
-      "url": "https://www.webhallen.com/se/product/397749",
-      "caveat": "Webhallen campaign price until 2026-12-17; max 2 per customer",
+      "price_sek": 7990,
+      "was_price_sek": 16990,
+      "discount_note": "~53% off (7990 vs 16990 SEK)",
+      "url": "https://www.webhallen.com/se/product/398532",
+      "caveat": "Webhallen campaign price until 2026-12-20; max 2 per customer",
       "category": "electronics",
-      "image": "images/wh-tcl-65-65q6c-4k-qd-mini-led-144hz-google-tv.jpg",
+      "image": "images/wh-lg-55-55qned86b6b-4k-qned-144hz-smart-tv-2026.jpg",
       "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 19990,
-        "market_low_30d": 12343,
-        "pre_hike_price": 9990,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-12",
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 5.0,
+        "status": "ok",
+        "store_low_30d": 16990,
+        "market_low_30d": 9439,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 53.0,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14558046#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=17028657#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1716,7 +1378,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14546232#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1742,19 +1404,19 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15111107#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Samsung HW-S710D/XE",
+      "name": "Samsung HW-S711D/XE",
       "shop": "Webhallen",
       "price_sek": 3490,
       "was_price_sek": 6990,
       "discount_note": "~50% off (3490 vs 6990 SEK)",
-      "url": "https://www.webhallen.com/se/product/370576",
+      "url": "https://www.webhallen.com/se/product/370577",
       "caveat": "Webhallen campaign price until 2026-12-24; max 2 per customer",
       "category": "electronics",
-      "image": "images/wh-samsung-hw-s710d-xe.jpg",
+      "image": "images/wh-samsung-hw-s711d-xe.jpg",
       "pricecheck": {
         "status": "unknown",
         "store_low_30d": null,
@@ -1768,59 +1430,7 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Samsung HW-B46CF/XE",
-      "shop": "Webhallen",
-      "price_sek": 1990,
-      "was_price_sek": 3990,
-      "discount_note": "~50% off (1990 vs 3990 SEK)",
-      "url": "https://www.webhallen.com/se/product/396279",
-      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
-      "category": "electronics",
-      "image": "images/wh-samsung-hw-b46cf-xe.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Keychron K2v3 RGB Aluminium Hot Swap QMK Keychron Super Red",
-      "shop": "Webhallen",
-      "price_sek": 799,
-      "was_price_sek": 1599,
-      "discount_note": "~50% off (799 vs 1599 SEK)",
-      "url": "https://www.webhallen.com/se/product/385946",
-      "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
-      "category": "computers",
-      "image": "images/wh-keychron-k2v3-rgb-aluminium-hot-swap-qmk-keychron-super-red.jpg",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 1599,
-        "market_low_30d": 1499,
-        "pre_hike_price": 799,
-        "pre_hike_month": "september",
-        "hike_date": "2026-09-29",
-        "sale_start": "2026-12-02",
-        "real_discount_pct": 0.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14583542#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1846,7 +1456,137 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16592338#statistics",
         "reason": "other_variant",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "SteelSeries Aerox 9 Wireless",
+      "shop": "Webhallen",
+      "price_sek": 899,
+      "was_price_sek": 1799,
+      "discount_note": "~50% off (899 vs 1799 SEK)",
+      "url": "https://www.webhallen.com/se/product/347438",
+      "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-steelseries-aerox-9-wireless.jpg",
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 1799,
+        "market_low_30d": 799,
+        "pre_hike_price": 999,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-29",
+        "sale_start": "2026-12-02",
+        "real_discount_pct": 10.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=6031946#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Logitech Pro X Superlight 2 - Vit",
+      "shop": "Webhallen",
+      "price_sek": 999,
+      "was_price_sek": 1999,
+      "discount_note": "~50% off (999 vs 1999 SEK)",
+      "url": "https://www.webhallen.com/se/product/363125",
+      "caveat": "Webhallen campaign price until 2026-12-30; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-logitech-pro-x-superlight-2-vit.jpg",
+      "pricecheck": {
+        "status": "suspect",
+        "store_low_30d": 999,
+        "market_low_30d": 792,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-02",
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=11991474#statistics",
+        "reason": "other_variant",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Logitech PRO X SUPERLIGHT 2 DEX - Svart",
+      "shop": "Webhallen",
+      "price_sek": 999,
+      "was_price_sek": 1999,
+      "discount_note": "~50% off (999 vs 1999 SEK)",
+      "url": "https://www.webhallen.com/se/product/389798",
+      "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-logitech-pro-x-superlight-2-dex-svart.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1999,
+        "market_low_30d": 989,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-02",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13870018#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Logitech Lift Vertical Ergonomic Mouse - Grafitgrå",
+      "shop": "Webhallen",
+      "price_sek": 399,
+      "was_price_sek": 799,
+      "discount_note": "~50% off (399 vs 799 SEK)",
+      "url": "https://www.webhallen.com/se/product/348471",
+      "caveat": "Webhallen campaign price until 2026-12-29; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-logitech-lift-vertical-ergonomic-mouse-grafitgra.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung HW-B46CF/XE",
+      "shop": "Webhallen",
+      "price_sek": 1990,
+      "was_price_sek": 3990,
+      "discount_note": "~50% off (1990 vs 3990 SEK)",
+      "url": "https://www.webhallen.com/se/product/396279",
+      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
+      "category": "electronics",
+      "image": "images/wh-samsung-hw-b46cf-xe.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1872,7 +1612,267 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=5168477#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung 85\" TQ85QN82HBUXNA / NQ4 AI gen2-processor / NQ HDR+ / 144hz / FreeSync Premium Pro / Tizen OS",
+      "shop": "Webhallen",
+      "price_sek": 14990,
+      "was_price_sek": 29990,
+      "discount_note": "~50% off (14990 vs 29990 SEK)",
+      "url": "https://www.webhallen.com/se/product/397662",
+      "caveat": "Webhallen campaign price until 2027-01-13; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-samsung-85-tq85qn82hbuxna-nq4-ai-gen2-processor-nq-hdr-144hz.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Zense Alux Thermo kaffebryggare",
+      "shop": "Webhallen",
+      "price_sek": 1499,
+      "was_price_sek": 2999,
+      "discount_note": "~50% off (1499 vs 2999 SEK)",
+      "url": "https://www.webhallen.com/se/product/403551",
+      "caveat": "Webhallen campaign price until 2026-12-22; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-zense-alux-thermo-kaffebryggare.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG 75\" 75QNED86B6B / 4K / QNED / 144Hz / Smart Tv (2026)",
+      "shop": "Webhallen",
+      "price_sek": 12990,
+      "was_price_sek": 25990,
+      "discount_note": "~50% off (12990 vs 25990 SEK)",
+      "url": "https://www.webhallen.com/se/product/398529",
+      "caveat": "Webhallen campaign price until 2026-12-20; max 2 per customer",
+      "category": "electronics",
+      "image": "images/wh-lg-75-75qned86b6b-4k-qned-144hz-smart-tv-2026.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 25990,
+        "market_low_30d": 15990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16562878#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Razer DeathAdder Essential Mus - Svart",
+      "shop": "Webhallen",
+      "price_sek": 229,
+      "was_price_sek": 449,
+      "discount_note": "~49% off (229 vs 449 SEK)",
+      "url": "https://www.webhallen.com/se/product/372774",
+      "caveat": "Webhallen campaign price until 2026-12-31; max 2 per customer",
+      "category": "computers",
+      "image": "images/wh-razer-deathadder-essential-mus-svart.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 449,
+        "market_low_30d": 228,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-04",
+        "real_discount_pct": 49.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=1574454#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "De'Longhi La Specialista Arte Espressomaskin EC9155.MB",
+      "shop": "Webhallen",
+      "price_sek": 3899,
+      "was_price_sek": 7599,
+      "discount_note": "~49% off (3899 vs 7599 SEK)",
+      "url": "https://www.webhallen.com/se/product/402794",
+      "caveat": "Webhallen campaign price until 2026-12-27; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-de-longhi-la-specialista-arte-espressomaskin-ec9155-mb.jpg",
+      "pricecheck": {
+        "status": "suspect",
+        "store_low_30d": 5845,
+        "market_low_30d": 3899,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=5861557#statistics",
+        "reason": "other_variant",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung Galaxy Watch8 44mm BT Graphite",
+      "shop": "Webhallen",
+      "price_sek": 1990,
+      "was_price_sek": 3890,
+      "discount_note": "~49% off (1990 vs 3890 SEK)",
+      "url": "https://www.webhallen.com/se/product/386890",
+      "caveat": "Webhallen campaign price until 2026-12-24; max 2 per customer",
+      "category": "electronics",
+      "image": "images/wh-samsung-galaxy-watch8-44mm-bt-graphite.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 3890,
+        "market_low_30d": 1990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 48.8,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14886103#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung Galaxy Watch8 44mm BT - Silver",
+      "shop": "Webhallen",
+      "price_sek": 1990,
+      "was_price_sek": 3890,
+      "discount_note": "~49% off (1990 vs 3890 SEK)",
+      "url": "https://www.webhallen.com/se/product/386882",
+      "caveat": "Webhallen campaign price until 2026-12-24; max 2 per customer",
+      "category": "electronics",
+      "image": "images/wh-samsung-galaxy-watch8-44mm-bt-silver.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 3890,
+        "market_low_30d": 1990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 48.8,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14886103#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Braun Rakapparat Series 9 PRO+ 9660CC",
+      "shop": "Webhallen",
+      "price_sek": 2825,
+      "was_price_sek": 5490,
+      "discount_note": "~49% off (2825 vs 5490 SEK)",
+      "url": "https://www.webhallen.com/se/product/389929",
+      "caveat": "Webhallen campaign price until 2026-12-20; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-braun-rakapparat-series-9-pro-9660cc.jpg",
+      "pricecheck": {
+        "status": "inflated",
+        "store_low_30d": 2825,
+        "market_low_30d": 2825,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-16",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15099464#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Philips 65'' OLED801 / 4K / OLED / Ambilight / 120Hz  / Smart TV",
+      "shop": "Webhallen",
+      "price_sek": 11990,
+      "was_price_sek": 22990,
+      "discount_note": "~48% off (11990 vs 22990 SEK)",
+      "url": "https://www.webhallen.com/se/product/403453",
+      "caveat": "Webhallen campaign price until 2026-12-24; max 2 per customer",
+      "category": "electronics",
+      "image": "images/wh-philips-65-oled801-4k-oled-ambilight-120hz-smart-tv.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Dyson PencilVac Fluffycones",
+      "shop": "Webhallen",
+      "price_sek": 2990,
+      "was_price_sek": 5730,
+      "discount_note": "~48% off (2990 vs 5730 SEK)",
+      "url": "https://www.webhallen.com/se/product/402150",
+      "caveat": "Webhallen campaign price until 2027-01-05; max 2 per customer",
+      "category": "household",
+      "image": "images/wh-dyson-pencilvac-fluffycones.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -1898,71 +1898,19 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13832396#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "TCL 75RM7L",
+      "name": "Bosch BGB6X320",
       "shop": "NetOnNet",
-      "price_sek": 14990,
-      "was_price_sek": 39990,
-      "discount_note": "~63% off (14990 vs 39990 SEK)",
-      "url": "https://www.netonnet.se/art/tv/75tumochstorre/tcl-75rm7l/1065139.16252/",
-      "caveat": "NetOnNet price until 2026-12-31",
+      "price_sek": 1590,
+      "was_price_sek": 3899,
+      "discount_note": "~59% off (1590 vs 3899 SEK)",
+      "url": "https://www.netonnet.se/art/hem-fritid/dammsugare-rengoring/dammsugare/bosch-bgb6x320/1067527.9262/",
+      "caveat": "NetOnNet price until 2026-12-27",
       "category": "electronics",
-      "image": "images/nn-tcl-75rm7l.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 39990,
-        "market_low_30d": 15990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-04",
-        "real_discount_pct": 62.5,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16499316#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Philips HD9285/90",
-      "shop": "NetOnNet",
-      "price_sek": 990,
-      "was_price_sek": 2490,
-      "discount_note": "~60% off (990 vs 2490 SEK)",
-      "url": "https://www.netonnet.se/art/hem-fritid/koksmaskiner/airfryer/philips-hd928590/1069048.18426/",
-      "caveat": "NetOnNet price until 2026-12-30",
-      "category": "electronics",
-      "image": "images/nn-philips-hd9285-90.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 2490,
-        "market_low_30d": 1524,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 60.2,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=10717998#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Philips Philips i9000 Prestige Shaver",
-      "shop": "NetOnNet",
-      "price_sek": 1999,
-      "was_price_sek": 4790,
-      "discount_note": "~58% off (1999 vs 4790 SEK)",
-      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/rakapparat/philips-philips-i9000-prestige-shaver/1054818.9135/",
-      "caveat": "NetOnNet price until 2026-12-29",
-      "category": "electronics",
-      "image": "images/nn-philips-philips-i9000-prestige-shaver.webp",
+      "image": "images/nn-bosch-bgb6x320.jpg",
       "pricecheck": {
         "status": "unknown",
         "store_low_30d": null,
@@ -1972,11 +1920,11 @@
         "hike_date": null,
         "sale_start": null,
         "real_discount_pct": null,
-        "confidence": "medium",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14560602#statistics",
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=5370459#statistics",
         "reason": "no_sale_start",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2002,85 +1950,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15283194#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Braun Braun Series 7 shaver 72-C7200CC",
-      "shop": "NetOnNet",
-      "price_sek": 1590,
-      "was_price_sek": 3359,
-      "discount_note": "~53% off (1590 vs 3359 SEK)",
-      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/rakapparat/braun-braun-series-7-shaver-72-c7200cc/1058473.9135/",
-      "caveat": "NetOnNet price until 2026-12-20",
-      "category": "electronics",
-      "image": "images/nn-braun-braun-series-7-shaver-72-c7200cc.webp",
-      "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 3359,
-        "market_low_30d": 1578.75,
-        "pre_hike_price": 1599,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-27",
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 0.6,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15111107#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Live Beam 4 - Black",
-      "shop": "NetOnNet",
-      "price_sek": 990,
-      "was_price_sek": 2100,
-      "discount_note": "~53% off (990 vs 2100 SEK)",
-      "url": "https://www.netonnet.se/art/ljud/horlurar/in-ear/jbl-live-beam-4-black/1063656.9292/",
-      "caveat": "NetOnNet price until 2026-12-15",
-      "category": "electronics",
-      "image": "images/nn-jbl-live-beam-4-black.png",
-      "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 1490,
-        "market_low_30d": 1490,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-10-17",
-        "real_discount_pct": 33.6,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16586752#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 65RM7L",
-      "shop": "NetOnNet",
-      "price_sek": 11990,
-      "was_price_sek": 25759,
-      "discount_note": "~53% off (11990 vs 25759 SEK)",
-      "url": "https://www.netonnet.se/art/tv/56-70tum/tcl-65rm7l/1065141.9119/",
-      "caveat": "NetOnNet price until 2026-12-31",
-      "category": "electronics",
-      "image": "images/nn-tcl-65rm7l.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 25759,
-        "market_low_30d": 11990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-04",
-        "real_discount_pct": 53.5,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16499311#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2106,33 +1976,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=6477445#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "JBL Tune Beam 2 - Black",
-      "shop": "NetOnNet",
-      "price_sek": 490,
-      "was_price_sek": 990,
-      "discount_note": "~51% off (490 vs 990 SEK)",
-      "url": "https://www.netonnet.se/art/ljud/horlurar/in-ear/jbl-tune-beam-2-black/1053386.9292/",
-      "caveat": "NetOnNet price until 2026-12-15",
-      "category": "electronics",
-      "image": "images/nn-jbl-tune-beam-2-black.webp",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13835432#statistics",
-        "reason": "no_sale_start",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2158,7 +2002,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14886103#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Braun Braun Series PRO+ shaver 9660CC",
+      "shop": "NetOnNet",
+      "price_sek": 2825,
+      "was_price_sek": 5490,
+      "discount_note": "~49% off (2825 vs 5490 SEK)",
+      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/rakapparat/braun-braun-series-pro-shaver-9660cc/1058475.9135/",
+      "caveat": "NetOnNet price until 2026-12-20",
+      "category": "electronics",
+      "image": "images/nn-braun-braun-series-pro-shaver-9660cc.webp",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 5490,
+        "market_low_30d": 3725,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 48.5,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15099464#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2184,85 +2054,7 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Braun Styler AIO 7580 Black / Deep Blue",
-      "shop": "NetOnNet",
-      "price_sek": 690,
-      "was_price_sek": 1290,
-      "discount_note": "~47% off (690 vs 1290 SEK)",
-      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/multitrimmer/braun-styler-aio-7580-black-deep-blue/1053819.15580/",
-      "caveat": "NetOnNet price until 2026-12-20",
-      "category": "computers",
-      "image": "images/nn-braun-styler-aio-7580-black-deep-blue.webp",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Roborock Qrevo 2 Pro White",
-      "shop": "NetOnNet",
-      "price_sek": 3990,
-      "was_price_sek": 7490,
-      "discount_note": "~47% off (3990 vs 7490 SEK)",
-      "url": "https://www.netonnet.se/art/hem-fritid/dammsugare-rengoring/robotdammsugare/sjalvtommande-robotdammsugare/roborock-qrevo-2-pro-white/1067289.21852/",
-      "caveat": "NetOnNet price until 2026-12-24",
-      "category": "electronics",
-      "image": "images/nn-roborock-qrevo-2-pro-white.jpg",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 7490,
-        "market_low_30d": 3990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 46.7,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16964950#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Braun Braun Series PRO+ shaver 9660CC",
-      "shop": "NetOnNet",
-      "price_sek": 2990,
-      "was_price_sek": 5490,
-      "discount_note": "~46% off (2990 vs 5490 SEK)",
-      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/rakapparat/braun-braun-series-pro-shaver-9660cc/1058475.9135/",
-      "caveat": "NetOnNet price until 2026-12-20",
-      "category": "electronics",
-      "image": "images/nn-braun-braun-series-pro-shaver-9660cc.webp",
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 5490,
-        "market_low_30d": 3725,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 45.5,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15099464#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2288,33 +2080,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16592338#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "JBL Bar 2.1 MK.2 soundbar",
+      "name": "Braun PL5412",
       "shop": "NetOnNet",
-      "price_sek": 2190,
-      "was_price_sek": 3990,
-      "discount_note": "~45% off (2190 vs 3990 SEK)",
-      "url": "https://www.netonnet.se/art/ljud/hogtalare/soundbar/jbl-bar-2-1-mk-2-soundbar/1067637.13774/",
-      "caveat": "NetOnNet price until 2026-12-15",
+      "price_sek": 4290,
+      "was_price_sek": 7790,
+      "discount_note": "~45% off (4290 vs 7790 SEK)",
+      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/ipl-behandling/braun-pl5412/1062200.9142/",
+      "caveat": "NetOnNet price until 2026-12-20",
       "category": "electronics",
-      "image": "images/nn-jbl-bar-2-1-mk-2-soundbar.jpg",
+      "image": "images/nn-braun-pl5412.jpg",
       "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 3990,
-        "market_low_30d": 3000,
-        "pre_hike_price": 2490,
-        "pre_hike_month": "oktober",
-        "hike_date": "2026-10-05",
-        "sale_start": "2026-11-16",
-        "real_discount_pct": 12.0,
+        "status": "ok",
+        "store_low_30d": 7790,
+        "market_low_30d": 4264.8,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 44.9,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=7468476#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16082655#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2340,7 +2132,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16696870#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2366,7 +2158,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16539219#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2382,7 +2174,7 @@
       "pricecheck": {
         "status": "raised_before_sale",
         "store_low_30d": 8990,
-        "market_low_30d": 8990,
+        "market_low_30d": null,
         "pre_hike_price": 5290,
         "pre_hike_month": "september",
         "hike_date": "2026-09-21",
@@ -2392,33 +2184,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16679417#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Samsung Galaxy A37 5G 128GB Awesome Lavender",
+      "name": "Midea MF205W105BA30W-N",
       "shop": "NetOnNet",
-      "price_sek": 2990,
-      "was_price_sek": 5290,
-      "discount_note": "~43% off (2990 vs 5290 SEK)",
-      "url": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/samsung-mobil/samsung-galaxy-a37-5g-128gb-awesome-lavender/1064243.9050/",
-      "caveat": "NetOnNet price until 2026-12-24",
+      "price_sek": 4990,
+      "was_price_sek": 8990,
+      "discount_note": "~44% off (4990 vs 8990 SEK)",
+      "url": "https://www.netonnet.se/art/vitvaror/tvattmaskin/frontmatad-tvattmaskin/midea-mf205w105ba30w-n/1067054.17968/",
+      "caveat": "NetOnNet price until 2027-01-10",
       "category": "electronics",
-      "image": "images/nn-samsung-galaxy-a37-5g-128gb-awesome-lavender.jpg",
+      "image": "images/nn-midea-mf205w105ba30w-n.jpg",
       "pricecheck": {
         "status": "ok",
-        "store_low_30d": 5290,
-        "market_low_30d": 3299,
+        "store_low_30d": 8990,
+        "market_low_30d": 8990,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-11-30",
-        "real_discount_pct": 43.5,
+        "sale_start": "2026-12-14",
+        "real_discount_pct": 44.5,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15868385#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=20049105#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2444,7 +2236,215 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16948017#statistics",
         "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "JBL Grip - Black",
+      "shop": "NetOnNet",
+      "price_sek": 690,
+      "was_price_sek": 1189,
+      "discount_note": "~42% off (690 vs 1189 SEK)",
+      "url": "https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalare/jbl-grip-black/1058718.13770/",
+      "caveat": "NetOnNet price until 2026-12-30",
+      "category": "electronics",
+      "image": "images/nn-jbl-grip-black.webp",
+      "pricecheck": {
+        "status": "inflated",
+        "store_low_30d": 690,
+        "market_low_30d": 690,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15333614#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "OBH Nordica Perfect Mix+ Classic blender 1,5l. 1200 W",
+      "shop": "NetOnNet",
+      "price_sek": 699,
+      "was_price_sek": 1190,
+      "discount_note": "~41% off (699 vs 1190 SEK)",
+      "url": "https://www.netonnet.se/art/hem-fritid/koksmaskiner/blender/obh-nordica-perfect-mix-classic-blender-15l-1200-w/1029932.9413/",
+      "caveat": "NetOnNet price until 2027-01-03",
+      "category": "household",
+      "image": "images/nn-obh-nordica-perfect-mix-classic-blender-1-5l-1200-w.webp",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1190,
+        "market_low_30d": 1190,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-07",
+        "real_discount_pct": 41.3,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=11620357#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Braun Styler BT 7540 Black / Deep Blue",
+      "shop": "NetOnNet",
+      "price_sek": 699,
+      "was_price_sek": 1190,
+      "discount_note": "~41% off (699 vs 1190 SEK)",
+      "url": "https://www.netonnet.se/art/personvard/harborttagning-rakning/skaggtrimmer/braun-styler-bt-7540-black-deep-blue/1053810.9139/",
+      "caveat": "NetOnNet price until 2026-12-20",
+      "category": "electronics",
+      "image": "images/nn-braun-styler-bt-7540-black-deep-blue.webp",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Philips 'Philips Evnia 34M2C3500L/00 / 34 / VA / 3440x1440 / 180Hz / 0,5ms'''",
+      "shop": "NetOnNet",
+      "price_sek": 2990,
+      "was_price_sek": 4990,
+      "discount_note": "~40% off (2990 vs 4990 SEK)",
+      "url": "https://www.netonnet.se/art/gaming/gamingskarm/gamingskarm-31-57-tum/philips-philips-evnia-34m2c3500l00-34-va-3440x1440-180hz-05ms/1051880.18234/",
+      "caveat": "NetOnNet price until 2026-12-30",
+      "category": "electronics",
+      "image": "images/nn-philips-philips-evnia-34m2c3500l-00-34-va-3440x1440-180hz-0-.jpg",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 4990,
+        "market_low_30d": 2612,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 40.1,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13819820#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG F2Y5FRPYWY.ABWQPSW",
+      "shop": "NetOnNet",
+      "price_sek": 5990,
+      "was_price_sek": 9990,
+      "discount_note": "~40% off (5990 vs 9990 SEK)",
+      "url": "https://www.netonnet.se/art/vitvaror/tvattmaskin/tvattmaskin-med-torktumlare/lg-f2y5frpywy-abwqpsw/1066161.17970/",
+      "caveat": "NetOnNet price until 2027-01-10",
+      "category": "electronics",
+      "image": "images/nn-lg-f2y5frpywy-abwqpsw.png",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Luxor LXQ5550UHD",
+      "shop": "NetOnNet",
+      "price_sek": 3990,
+      "was_price_sek": 6490,
+      "discount_note": "~39% off (3990 vs 6490 SEK)",
+      "url": "https://www.netonnet.se/art/tv/46-55tum/luxor-lxq5550uhd/1034781.9116/",
+      "caveat": "NetOnNet price until 2026-12-23",
+      "category": "electronics",
+      "image": "images/nn-luxor-lxq5550uhd.webp",
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 6490,
+        "market_low_30d": 6490,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-11-27",
+        "real_discount_pct": 38.5,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13930690#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Roborock Q7 TF Black",
+      "shop": "NetOnNet",
+      "price_sek": 1490,
+      "was_price_sek": 2430,
+      "discount_note": "~39% off (1490 vs 2430 SEK)",
+      "url": "https://www.netonnet.se/art/hem-fritid/dammsugare-rengoring/robotdammsugare/roborock-q7-tf-black/1055581.9263/",
+      "caveat": "NetOnNet price until 2026-12-20",
+      "category": "electronics",
+      "image": "images/nn-roborock-q7-tf-black.webp",
+      "pricecheck": {
+        "status": "suspect",
+        "store_low_30d": 1690,
+        "market_low_30d": 1690,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-10-05",
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14903319#statistics",
+        "reason": "partial_history",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Roborock Q10V+ White",
+      "shop": "NetOnNet",
+      "price_sek": 2990,
+      "was_price_sek": 4790,
+      "discount_note": "~38% off (2990 vs 4790 SEK)",
+      "url": "https://www.netonnet.se/art/hem-fritid/dammsugare-rengoring/robotdammsugare/roborock-q10v-white/1055586.9263/",
+      "caveat": "NetOnNet price until 2026-12-20",
+      "category": "electronics",
+      "image": "images/nn-roborock-q10v-white.webp",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2470,33 +2470,59 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16976328#statistics",
         "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "JBL Live 770NC Trådlösa hörlurar",
+      "name": "Nomadelic Solo 550 trådlösa over-ear-hörlurar med Hybrid ANC Beige",
       "shop": "Kjell & Company",
-      "price_sek": 790,
-      "was_price_sek": 1690,
-      "discount_note": "~53% off (790 vs 1690 SEK)",
-      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/tradlosa-horlurar/jbl-live-770nc-tradlosa-horlurar-p65485",
-      "caveat": "Kjell price until 2026-12-13",
+      "price_sek": 199.9,
+      "was_price_sek": 499.9,
+      "discount_note": "~60% off (199.9 vs 499.9 SEK)",
+      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/tradlosa-horlurar/nomadelic-solo-550-tradlosa-over-ear-horlurar-med-hybrid-anc-beige-p24902",
+      "caveat": "Kjell price until 2026-12-19",
       "category": "electronics",
-      "image": "images/kj-jbl-live-770nc-tradlosa-horlurar.webp",
+      "image": "images/kj-nomadelic-solo-550-tradlosa-over-ear-horlurar-med-hybrid-anc.webp",
       "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
+        "status": "suspect",
+        "store_low_30d": 375,
+        "market_low_30d": 375,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": null,
+        "sale_start": "2026-12-13",
         "real_discount_pct": null,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=11992082#statistics",
-        "reason": "no_sale_start",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16976323#statistics",
+        "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Värmeljus LED laddbara 4-pack",
+      "shop": "Kjell & Company",
+      "price_sek": 89,
+      "was_price_sek": 189,
+      "discount_note": "~53% off (89 vs 189 SEK)",
+      "url": "https://www.kjell.com/se/produkter/belysning-lampor/led-ljus/varmeljus-led-laddbara-4-pack-p66527",
+      "caveat": "Kjell price until 2027-01-10",
+      "category": "household",
+      "image": "images/kj-varmeljus-led-laddbara-4-pack.webp",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": 189,
+        "market_low_30d": 189,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-11",
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=24091684#statistics",
+        "reason": "partial_history",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2522,19 +2548,71 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=9659125#statistics",
         "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Ledsavers Frostad Reservlampa till Adventsljusstakar LED 7-pack",
+      "name": "Soundcore V20i Open-Ear hörlurar svart",
       "shop": "Kjell & Company",
-      "price_sek": 39,
-      "was_price_sek": 79.9,
-      "discount_note": "~51% off (39 vs 79.9 SEK)",
-      "url": "https://www.kjell.com/se/produkter/belysning-lampor/julbelysning/lampor-till-adventsljusstake/ledsavers-frostad-reservlampa-till-adventsljusstakar-led-7-pack-p64349",
+      "price_sek": 290,
+      "was_price_sek": 599,
+      "discount_note": "~52% off (290 vs 599 SEK)",
+      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/sporthorlurar/soundcore-v20i-open-ear-horlurar-svart-p24673",
+      "caveat": "Kjell price until 2026-12-27",
+      "category": "electronics",
+      "image": "images/kj-soundcore-v20i-open-ear-horlurar-svart.webp",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "medium",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13835872#statistics",
+        "reason": "no_sale_start",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Ledsavers Discolampa med fjärrkontroll",
+      "shop": "Kjell & Company",
+      "price_sek": 119,
+      "was_price_sek": 249.9,
+      "discount_note": "~52% off (119 vs 249.9 SEK)",
+      "url": "https://www.kjell.com/se/produkter/hem-fritid/fest/discobelysning/ledsavers-discolampa-med-fjarrkontroll-p64679",
       "caveat": "Kjell price until 2027-01-01",
       "category": "electronics",
-      "image": "images/kj-ledsavers-frostad-reservlampa-till-adventsljusstakar-led-7-p.jpg",
+      "image": "images/kj-ledsavers-discolampa-med-fjarrkontroll.webp",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "low",
+        "history_url": null,
+        "reason": "uncertain_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Kronljus LED 2-pack",
+      "shop": "Kjell & Company",
+      "price_sek": 39,
+      "was_price_sek": 79,
+      "discount_note": "~51% off (39 vs 79 SEK)",
+      "url": "https://www.kjell.com/se/produkter/belysning-lampor/led-ljus/kronljus-led-2-pack-p66522",
+      "caveat": "Kjell price until 2027-01-10",
+      "category": "electronics",
+      "image": "images/kj-kronljus-led-2-pack.webp",
       "pricecheck": {
         "status": "unknown",
         "store_low_30d": null,
@@ -2548,7 +2626,7 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2574,97 +2652,45 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Nomadelic TWS ANC-hörlurar Solo 900",
+      "name": "Arlo Essential doorbell 2 2K Trådlös dörrklocka",
       "shop": "Kjell & Company",
-      "price_sek": 444,
-      "was_price_sek": 899,
-      "discount_note": "~51% off (444 vs 899 SEK)",
-      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/tradlosa-horlurar/nomadelic-tws-anc-horlurar-solo-900-p24696",
-      "caveat": "Kjell price until 2026-12-13",
+      "price_sek": 990,
+      "was_price_sek": 1989,
+      "discount_note": "~50% off (990 vs 1989 SEK)",
+      "url": "https://www.kjell.com/se/produkter/sakerhet-overvakning/dorrklockor/smarta-dorrklockor/arlo-essential-doorbell-2-2k-tradlos-dorrklocka-p65824",
+      "caveat": "Kjell price until 2026-12-27",
       "category": "electronics",
-      "image": "images/kj-nomadelic-tws-anc-horlurar-solo-900.webp",
+      "image": "images/kj-arlo-essential-doorbell-2-2k-tradlos-dorrklocka.jpg",
       "pricecheck": {
         "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
+        "store_low_30d": 1989,
+        "market_low_30d": 988,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": null,
+        "sale_start": "2026-12-02",
         "real_discount_pct": null,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16030741#statistics",
-        "reason": "no_sale_start",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13469620#statistics",
+        "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "JLab JBuds Mini ANC true wireless-hörlurar Grafit",
+      "name": "Äggkokare 7 ägg",
       "shop": "Kjell & Company",
-      "price_sek": 349,
-      "was_price_sek": 699,
-      "discount_note": "~50% off (349 vs 699 SEK)",
-      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/true-wireless-horlurar/jlab-jbuds-mini-anc-true-wireless-horlurar-grafit-p66914",
-      "caveat": "Kjell price until 2026-12-13",
+      "price_sek": 99,
+      "was_price_sek": 199.9,
+      "discount_note": "~50% off (99 vs 199.9 SEK)",
+      "url": "https://www.kjell.com/se/produkter/hem-fritid/kok-matsal/aggkokare/aggkokare-7-agg-p49991",
+      "caveat": "Kjell price until 2026-12-24",
       "category": "electronics",
-      "image": "images/kj-jlab-jbuds-mini-anc-true-wireless-horlurar-grafit.webp",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=12002685#statistics",
-        "reason": "no_sale_start",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Luxorparts Kamera för barn Rosa",
-      "shop": "Kjell & Company",
-      "price_sek": 199,
-      "was_price_sek": 399,
-      "discount_note": "~50% off (199 vs 399 SEK)",
-      "url": "https://www.kjell.com/se/produkter/ljud-bild/foto-video/kameror/kameror-for-barn/luxorparts-kamera-for-barn-rosa-p66331",
-      "caveat": "Kjell Club member price (free membership) until 2026-12-23; non-member 399 kr",
-      "category": "electronics",
-      "image": "images/kj-luxorparts-kamera-for-barn-rosa.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "low",
-        "history_url": null,
-        "reason": "uncertain_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Eufy eufyCam Solo E30 Trådlös övervakningskamera",
-      "shop": "Kjell & Company",
-      "price_sek": 999,
-      "was_price_sek": 1999,
-      "discount_note": "~50% off (999 vs 1999 SEK)",
-      "url": "https://www.kjell.com/se/produkter/sakerhet-overvakning/kameraovervakning/overvakningskameror/overvakningskameror-utomhus/eufy-eufycam-solo-e30-tradlos-overvakningskamera-p51949",
-      "caveat": "Kjell price until 2026-12-13",
-      "category": "electronics",
-      "image": "images/kj-eufy-eufycam-solo-e30-tradlos-overvakningskamera.jpg",
+      "image": "images/kj-aggkokare-7-agg.webp",
       "pricecheck": {
         "status": "unknown",
         "store_low_30d": null,
@@ -2678,33 +2704,33 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Reolink Argus 3 Pro Trådlös Övervakningskamera",
+      "name": "Nomadelic Solo 330 Sport open-ear-hörlurar",
       "shop": "Kjell & Company",
-      "price_sek": 749,
-      "was_price_sek": 1499,
-      "discount_note": "~50% off (749 vs 1499 SEK)",
-      "url": "https://www.kjell.com/se/produkter/sakerhet-overvakning/kameraovervakning/overvakningskameror/natverkskameror/reolink-argus-3-pro-tradlos-overvakningskamera-p60394",
-      "caveat": "Kjell price until 2027-01-03",
+      "price_sek": 199.9,
+      "was_price_sek": 399.9,
+      "discount_note": "~50% off (199.9 vs 399.9 SEK)",
+      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/tradlosa-horlurar/nomadelic-solo-330-sport-open-ear-horlurar-p65788",
+      "caveat": "Kjell Club member price (free membership) until 2026-12-19; non-member 399.9 kr",
       "category": "electronics",
-      "image": "images/kj-reolink-argus-3-pro-tradlos-overvakningskamera.webp",
+      "image": "images/kj-nomadelic-solo-330-sport-open-ear-horlurar.webp",
       "pricecheck": {
         "status": "unknown",
-        "store_low_30d": 1499,
-        "market_low_30d": 940,
+        "store_low_30d": null,
+        "market_low_30d": null,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-12-07",
+        "sale_start": null,
         "real_discount_pct": null,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=6547629#statistics",
-        "reason": "partial_history",
+        "confidence": "medium",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16339930#statistics",
+        "reason": "no_sale_start",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2730,45 +2756,45 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Logitech G G309 Lightspeed Trådlös datormus Svart",
+      "name": "Mercusys Halo H47BE Mesh Wifi 7-system 2-pack",
       "shop": "Kjell & Company",
-      "price_sek": 499,
-      "was_price_sek": 999,
-      "discount_note": "~50% off (499 vs 999 SEK)",
-      "url": "https://www.kjell.com/se/produkter/dator/datormus/tradlosa-moss/logitech-g-g309-lightspeed-tradlos-datormus-svart-p65876",
-      "caveat": "Kjell price until 2026-12-20",
+      "price_sek": 1999,
+      "was_price_sek": 3990,
+      "discount_note": "~50% off (1999 vs 3990 SEK)",
+      "url": "https://www.kjell.com/se/produkter/natverk/mesh/mercusys-halo-h47be-mesh-wifi-7-system-2-pack-p66175",
+      "caveat": "Kjell price until 2027-01-01",
       "category": "computers",
-      "image": "images/kj-logitech-g-g309-lightspeed-tradlos-datormus-svart.webp",
+      "image": "images/kj-mercusys-halo-h47be-mesh-wifi-7-system-2-pack.jpg",
       "pricecheck": {
-        "status": "suspect",
-        "store_low_30d": 800,
-        "market_low_30d": 471,
+        "status": "unknown",
+        "store_low_30d": 3990,
+        "market_low_30d": 2226,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-11-30",
+        "sale_start": "2026-12-02",
         "real_discount_pct": null,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=13722449#statistics",
-        "reason": "other_variant",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14435827#statistics",
+        "reason": "partial_history",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Nomadelic Nomadelic Solo 221 Kids trådlösa on-ear-hörlurar för barn Rosa",
+      "name": "Luxorparts Kamera för barn Rosa",
       "shop": "Kjell & Company",
-      "price_sek": 149,
-      "was_price_sek": 299.9,
-      "discount_note": "~50% off (149 vs 299.9 SEK)",
-      "url": "https://www.kjell.com/se/produkter/ljud-bild/horlurar-headset/barnhorlurar/nomadelic-nomadelic-solo-221-kids-tradlosa-on-ear-horlurar-for-barn-rosa-p69903",
-      "caveat": "Kjell Club member price (free membership) until 2026-12-23; non-member 299.9 kr",
+      "price_sek": 199,
+      "was_price_sek": 399,
+      "discount_note": "~50% off (199 vs 399 SEK)",
+      "url": "https://www.kjell.com/se/produkter/ljud-bild/foto-video/kameror/kameror-for-barn/luxorparts-kamera-for-barn-rosa-p66331",
+      "caveat": "Kjell Club member price (free membership) until 2026-12-23; non-member 399 kr",
       "category": "electronics",
-      "image": "images/kj-nomadelic-nomadelic-solo-221-kids-tradlosa-on-ear-horlurar-f.webp",
+      "image": "images/kj-luxorparts-kamera-for-barn-rosa.jpg",
       "pricecheck": {
         "status": "unknown",
         "store_low_30d": null,
@@ -2782,85 +2808,33 @@
         "history_url": null,
         "reason": "uncertain_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Magnetisk och delbar handvärmare med powerbank",
+      "name": "Sminkspegel med LED-belysning",
       "shop": "Kjell & Company",
-      "price_sek": 249,
-      "was_price_sek": 499,
-      "discount_note": "~50% off (249 vs 499 SEK)",
-      "url": "https://www.kjell.com/se/produkter/hem-fritid/kropp-halsa/varmare/handvarmare/magnetisk-och-delbar-handvarmare-med-powerbank-p20244",
-      "caveat": "Kjell price until 2026-12-23",
-      "category": "household",
-      "image": "images/kj-magnetisk-och-delbar-handvarmare-med-powerbank.webp",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Multistyler 7-i-1 hårfön",
-      "shop": "Kjell & Company",
-      "price_sek": 499,
-      "was_price_sek": 990,
-      "discount_note": "~50% off (499 vs 990 SEK)",
-      "url": "https://www.kjell.com/se/produkter/hem-fritid/kropp-halsa/harvard/harfon/multistyler-7-i-1-harfon-p66700",
-      "caveat": "Kjell price until 2026-12-28",
-      "category": "household",
-      "image": "images/kj-multistyler-7-i-1-harfon.webp",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 98\" Q6C Premium QD-MiniLED TV (2025)",
-      "shop": "Komplett",
-      "price_sek": 19990,
-      "was_price_sek": 79990,
-      "discount_note": "~75% off (19990 vs 79990 SEK)",
-      "url": "https://www.komplett.se/product/1338663/tv-ljud-bild/tv/over-80-tums-tv/tcl-98-q6c-premium-qd-miniled-tv-2025",
-      "caveat": "Komplett Julrea price until 2026-12-17; was = lowest price last 30 days; web stock 18",
+      "price_sek": 149,
+      "was_price_sek": 299,
+      "discount_note": "~50% off (149 vs 299 SEK)",
+      "url": "https://www.kjell.com/se/produkter/hem-fritid/kropp-halsa/sminkspeglar/sminkspegel-med-led-belysning-p47806",
+      "caveat": "Kjell price until 2026-12-24",
       "category": "electronics",
-      "image": null,
+      "image": "images/kj-sminkspegel-med-led-belysning.webp",
       "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 79990,
-        "market_low_30d": 27990,
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 75.0,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14930638#statistics",
-        "reason": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2870,7 +2844,7 @@
       "was_price_sek": 5999,
       "discount_note": "~67% off (1999 vs 5999 SEK)",
       "url": "https://www.komplett.se/product/1346059/hem-fritid/kaffe/espressomaskiner/wilfa-volo-automatisk-espressomaskin",
-      "caveat": "Komplett Julrea price until 2026-12-22; was = lowest price last 30 days; web stock 20+",
+      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 20+",
       "category": "household",
       "image": null,
       "pricecheck": {
@@ -2886,33 +2860,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13832396#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 85\" Q6C Premium QD-MiniLED TV (2025)",
-      "shop": "Komplett",
-      "price_sek": 14490,
-      "was_price_sek": 39990,
-      "discount_note": "~64% off (14490 vs 39990 SEK)",
-      "url": "https://www.komplett.se/product/1338638/tv-ljud-bild/tv/over-80-tums-tv/tcl-85-q6c-premium-qd-miniled-tv-2025",
-      "caveat": "Komplett Julrea price until 2026-12-17; was = lowest price last 30 days; web stock 20+",
-      "category": "electronics",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 39990,
-        "market_low_30d": 19990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 63.8,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14931928#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2938,33 +2886,85 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16499316#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Braun Series 7 elektrisk rakapparat 72-C7200CC",
+      "name": "Bosch MFQ49700 Elvisp MFQ4",
+      "shop": "Komplett",
+      "price_sek": 799,
+      "was_price_sek": 2099,
+      "discount_note": "~62% off (799 vs 2099 SEK)",
+      "url": "https://www.komplett.se/product/1342809/hem-fritid/koksapparater/stavmixers-elvispar/bosch-mfq49700-elvisp-mfq4",
+      "caveat": "Komplett Julrea price until 2026-12-27; was = lowest price last 30 days; web stock 10",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "inflated",
+        "store_low_30d": 799,
+        "market_low_30d": 799,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-16",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=6498555#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Braun Series 7 72-C7200CC Elektrisk rakapparat",
       "shop": "Komplett",
       "price_sek": 1590,
       "was_price_sek": 3990,
       "discount_note": "~60% off (1590 vs 3990 SEK)",
-      "url": "https://www.komplett.se/product/1327622/hem-fritid/personlig-omvaardnad/rakning-haarborttagning/rakapparat/braun-series-7-elektrisk-rakapparat-72-c7200cc",
+      "url": "https://www.komplett.se/product/1327622/hem-fritid/personlig-omvaardnad/rakning-haarborttagning/rakapparat/braun-series-7-72-c7200cc-elektrisk-rakapparat",
       "caveat": "Komplett Julrea price until 2026-12-20; was = lowest price last 30 days; web stock 20+",
       "category": "household",
       "image": null,
       "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15111107#statistics",
+        "reason": "no_sale_start",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Philips i9000 Prestige rakapparat XP9208/30",
+      "shop": "Komplett",
+      "price_sek": 1999,
+      "was_price_sek": 4949,
+      "discount_note": "~60% off (1999 vs 4949 SEK)",
+      "url": "https://www.komplett.se/product/1322748/hem-fritid/personlig-omvaardnad/rakning-haarborttagning/rakapparat/philips-i9000-prestige-rakapparat-xp920830",
+      "caveat": "Komplett Julrea price until 2027-01-03; was = lowest price last 30 days; web stock 16",
+      "category": "household",
+      "image": null,
+      "pricecheck": {
         "status": "ok",
-        "store_low_30d": 3990,
-        "market_low_30d": 1578.75,
+        "store_low_30d": 4949,
+        "market_low_30d": 1999,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
         "sale_start": "2026-11-30",
-        "real_discount_pct": 60.2,
+        "real_discount_pct": 59.6,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15111107#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14523510#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -2974,7 +2974,7 @@
       "was_price_sek": 485,
       "discount_note": "~59% off (199 vs 485 SEK)",
       "url": "https://www.komplett.se/product/1343059/gaming/konsoler/tillbehor-till-spelkonsoler/deltaco-ergonomic-switch-2-game-controller",
-      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 40",
+      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 23",
       "category": "electronics",
       "image": null,
       "pricecheck": {
@@ -2990,59 +2990,7 @@
         "history_url": null,
         "reason": "no_match",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Logitech G305 Lightspeed Trådlös Gamingmus (vit)",
-      "shop": "Komplett",
-      "price_sek": 299,
-      "was_price_sek": 699,
-      "discount_note": "~57% off (299 vs 699 SEK)",
-      "url": "https://www.komplett.se/product/1010250/gaming/spelutrustning/gamingmus/logitech-g305-lightspeed-traadlos-gamingmus-vit",
-      "caveat": "Komplett Julrea price until 2026-12-12; was = lowest price last 30 days; web stock 50+",
-      "category": "computers",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 699,
-        "market_low_30d": 399,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-12",
-        "real_discount_pct": 57.2,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=4805874#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 75\" Q6C Premium QD-MiniLED TV (2025)",
-      "shop": "Komplett",
-      "price_sek": 12490,
-      "was_price_sek": 27990,
-      "discount_note": "~55% off (12490 vs 27990 SEK)",
-      "url": "https://www.komplett.se/product/1338637/tv-ljud-bild/tv/70-79-tums-tv/tcl-75-q6c-premium-qd-miniled-tv-2025",
-      "caveat": "Komplett Julrea price until 2026-12-17; was = lowest price last 30 days; web stock 15",
-      "category": "electronics",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 27990,
-        "market_low_30d": 11990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 55.4,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14558020#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3068,33 +3016,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15426335#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Ninja BlendBoss Blender DB351EUCY",
+      "name": "Whirlpool OMR58HU1B integrerad ugn (svart)",
       "shop": "Komplett",
-      "price_sek": 777,
-      "was_price_sek": 1699,
-      "discount_note": "~54% off (777 vs 1699 SEK)",
-      "url": "https://www.komplett.se/product/1339617/hem-fritid/koksapparater/blenders/ninja-blendboss-blender-db351eucy",
-      "caveat": "Komplett Julrea price until 2026-12-20; was = lowest price last 30 days; web stock 8",
+      "price_sek": 3490,
+      "was_price_sek": 7695,
+      "discount_note": "~55% off (3490 vs 7695 SEK)",
+      "url": "https://www.komplett.se/product/1323181/vitvaror/ugn-spis/ugn/whirlpool-omr58hu1b-integrerad-ugn-svart",
+      "caveat": "Komplett Julrea price until 2027-01-10; was = lowest price last 30 days; web stock 10+",
       "category": "household",
       "image": null,
       "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
+        "status": "raised_before_sale",
+        "store_low_30d": 7695,
+        "market_low_30d": 5990,
+        "pre_hike_price": 3490,
+        "pre_hike_month": "november",
+        "hike_date": "2026-11-09",
+        "sale_start": "2026-12-14",
+        "real_discount_pct": 0.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14659238#statistics",
+        "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3120,7 +3068,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=17783969#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3146,7 +3094,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=15099464#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3172,7 +3120,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14431371#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3198,33 +3146,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=6477445#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Samsung RR39C7BG7WW/EF Kyl (vit)",
-      "shop": "Komplett",
-      "price_sek": 7490,
-      "was_price_sek": 15990,
-      "discount_note": "~53% off (7490 vs 15990 SEK)",
-      "url": "https://www.komplett.se/product/1341445/vitvaror/frysar-kylskaap/kylskaap/samsung-rr39c7bg7wwef-kyl-vit",
-      "caveat": "Komplett Julrea price until 2026-12-13; was = lowest price last 30 days; web stock 10+",
-      "category": "household",
-      "image": null,
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3234,7 +3156,7 @@
       "was_price_sek": 16990,
       "discount_note": "~53% off (7990 vs 16990 SEK)",
       "url": "https://www.komplett.se/product/1339478/tv-ljud-bild/tv/50-59-tums-tv/lg-55-qned86-evo-miniled-4k-smart-tv-2026",
-      "caveat": "Komplett Julrea price until 2026-12-27; was = lowest price last 30 days; web stock 20+",
+      "caveat": "Komplett Julrea price until 2026-12-20; was = lowest price last 30 days; web stock 14",
       "category": "electronics",
       "image": null,
       "pricecheck": {
@@ -3250,7 +3172,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=17028657#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3276,33 +3198,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16499311#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "TCL 50\" Q6C Premium QD-MiniLED TV (2025)",
-      "shop": "Komplett",
-      "price_sek": 6990,
-      "was_price_sek": 14990,
-      "discount_note": "~53% off (6990 vs 14990 SEK)",
-      "url": "https://www.komplett.se/product/1338651/tv-ljud-bild/tv/50-59-tums-tv/tcl-50-q6c-premium-qd-miniled-tv-2025",
-      "caveat": "Komplett Julrea price until 2026-12-17; was = lowest price last 30 days; web stock 20+",
-      "category": "electronics",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 14990,
-        "market_low_30d": 6701,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-11-20",
-        "real_discount_pct": 53.4,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15567717#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3328,33 +3224,189 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14546232#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Roborock Saros 20 robotdammsugare (svart)",
+      "name": "OBH Nordica Perfect Mix+ Classic Blender 1,5l",
       "shop": "Komplett",
-      "price_sek": 6990,
-      "was_price_sek": 14990,
-      "discount_note": "~53% off (6990 vs 14990 SEK)",
-      "url": "https://www.komplett.se/product/1335751/hem-fritid/dammsugare-rengoring/robotdammsugare/roborock-saros-20-robotdammsugare-svart",
-      "caveat": "Komplett Julrea price until 2026-12-24; was = lowest price last 30 days; web stock 50+",
+      "price_sek": 699,
+      "was_price_sek": 1490,
+      "discount_note": "~53% off (699 vs 1490 SEK)",
+      "url": "https://www.komplett.se/product/1314415/hem-fritid/koksapparater/blenders/obh-nordica-perfect-mix-classic-blender-15l",
+      "caveat": "Komplett Julrea price until 2027-01-03; was = lowest price last 30 days; web stock 20+",
       "category": "household",
       "image": null,
       "pricecheck": {
-        "status": "raised_before_sale",
-        "store_low_30d": 14990,
-        "market_low_30d": 10186,
-        "pre_hike_price": 8490,
-        "pre_hike_month": "september",
-        "hike_date": "2026-09-25",
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 17.7,
+        "status": "ok",
+        "store_low_30d": 1490,
+        "market_low_30d": 1190,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-07",
+        "real_discount_pct": 53.1,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16030637#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=11620357#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Keychron K3 V3 RGB Aluminium QMK Low Profile 2.0 Super Brown trådlös tangentbord",
+      "shop": "Komplett",
+      "price_sek": 699,
+      "was_price_sek": 1449,
+      "discount_note": "~52% off (699 vs 1449 SEK)",
+      "url": "https://www.komplett.se/product/1324356/gaming/spelutrustning/gamingtangentbord/keychron-k3-v3-rgb-aluminium-qmk-low-profile-20-super-brown-traadlos-tangentbord",
+      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 50+",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1449,
+        "market_low_30d": 990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-02",
+        "real_discount_pct": 51.8,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14583503#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Keychron K3 V3 RGB Aluminium Hot Swap QMK Low Profile 2.0 Red trådlös tangentbord",
+      "shop": "Komplett",
+      "price_sek": 699,
+      "was_price_sek": 1449,
+      "discount_note": "~52% off (699 vs 1449 SEK)",
+      "url": "https://www.komplett.se/product/1324350/gaming/spelutrustning/gamingtangentbord/keychron-k3-v3-rgb-aluminium-hot-swap-qmk-low-profile-20-red-traadlos-tangentbord",
+      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 50+",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1449,
+        "market_low_30d": 990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-02",
+        "real_discount_pct": 51.8,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14583541#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Phanteks AMP GH 650W PSU",
+      "shop": "Komplett",
+      "price_sek": 579,
+      "was_price_sek": 1199,
+      "discount_note": "~52% off (579 vs 1199 SEK)",
+      "url": "https://www.komplett.se/product/1322713/datorutrustning/datorkomponenter/nataggregat/nataggregat/phanteks-amp-gh-650w-psu",
+      "caveat": "Komplett Julrea price until 2026-12-30; was = lowest price last 30 days; web stock 50+",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 1199,
+        "market_low_30d": 599,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 51.7,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15355300#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Trigger Grip Universal Grip Tape Kit",
+      "shop": "Komplett",
+      "price_sek": 49,
+      "was_price_sek": 99,
+      "discount_note": "~51% off (49 vs 99 SEK)",
+      "url": "https://www.komplett.se/product/1338040/gaming/spelutrustning/tillbehor-till-gaming-tangentbord-och-mus/trigger-grip-universal-grip-tape-kit",
+      "caveat": "Komplett Julrea price until 2026-12-31; was = lowest price last 30 days; web stock 50+",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": "low",
+        "history_url": null,
+        "reason": "uncertain_match",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Anker soundcore P30i",
+      "shop": "Amazon.se",
+      "price_sek": 290,
+      "was_price_sek": 599,
+      "discount_note": "~52% off (290 vs 599 SEK)",
+      "url": "https://www.amazon.se/dp/B0CRTYZG5C",
+      "caveat": "Amazon.se Blixterbjudande (time-limited lightning deal, can sell out); was = Amazon median price",
+      "category": "electronics",
+      "image": "images/amz-anker-soundcore-p30i.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "shop_not_supported",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Anker Laptop Powerbank",
+      "shop": "Amazon.se",
+      "price_sek": 790,
+      "was_price_sek": 1190,
+      "discount_note": "~34% off (790 vs 1190 SEK)",
+      "url": "https://www.amazon.se/dp/B0DCBB2YTR",
+      "caveat": "Amazon.se Blixterbjudande (time-limited lightning deal, can sell out); was = Amazon median price",
+      "category": "computers",
+      "image": "images/amz-anker-laptop-powerbank.jpg",
+      "pricecheck": {
+        "status": "unknown",
+        "store_low_30d": null,
+        "market_low_30d": null,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": null,
+        "real_discount_pct": null,
+        "confidence": null,
+        "history_url": null,
+        "reason": "shop_not_supported",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3380,111 +3432,33 @@
         "history_url": null,
         "reason": "shop_not_supported",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Philips Oneblade 360 Hybrid Face + Body",
-      "shop": "Amazon.se",
-      "price_sek": 351.89,
-      "was_price_sek": 551.19,
-      "discount_note": "~36% off (351.89 vs 551.19 SEK)",
-      "url": "https://www.amazon.se/dp/B0DXLBZF4Q",
-      "caveat": "Amazon.se Blixterbjudande (time-limited lightning deal, can sell out); was = Amazon median price",
-      "category": "electronics",
-      "image": "images/amz-philips-oneblade-360-hybrid-face-body.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "shop_not_supported",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Philips PowerPro Compact Dammsugare utan påse",
-      "shop": "Amazon.se",
-      "price_sek": 1176.99,
-      "was_price_sek": 1726.05,
-      "discount_note": "~32% off (1176.99 vs 1726.05 SEK)",
-      "url": "https://www.amazon.se/dp/B01MTF06KN",
-      "caveat": "Amazon.se Blixterbjudande (time-limited lightning deal, can sell out); was = Amazon median price",
-      "category": "household",
-      "image": "images/amz-philips-powerpro-compact-dammsugare-utan-pase.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "shop_not_supported",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Anker soundcore P30i",
-      "shop": "Amazon.se",
-      "price_sek": 290,
-      "was_price_sek": 580.04,
-      "discount_note": "~50% off (290 vs 580.04 SEK)",
-      "url": "https://www.amazon.se/dp/B0CRTPF7CZ",
-      "caveat": "Amazon.se Blixterbjudande (time-limited lightning deal, can sell out); was = Amazon lägst price",
-      "category": "electronics",
-      "image": "images/amz-anker-soundcore-p30i.jpg",
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "shop_not_supported",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Dreame Aqua 10 Ultra Roller Robotdammsugare R9535A",
+      "name": "Philips i9000 Prestige Ultra rakapparat XP9404/46 (silver)",
       "shop": "Elgiganten",
-      "price_sek": 5490,
-      "was_price_sek": 14890,
-      "discount_note": "~63% off (5490 vs 14890 SEK)",
-      "url": "https://www.elgiganten.se/search?q=977755",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 57 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 977755",
+      "price_sek": 2999,
+      "was_price_sek": 6999,
+      "discount_note": "~57% off (2999 vs 6999 SEK)",
+      "url": "https://www.elgiganten.se/search?q=904691",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 78 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 904691",
       "category": "household",
       "image": null,
       "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
+        "status": "ok",
+        "store_low_30d": 6999,
+        "market_low_30d": 3359.4,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "low",
-        "history_url": null,
-        "reason": "uncertain_match",
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 57.2,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14598574#statistics",
+        "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3494,7 +3468,7 @@
       "was_price_sek": 2190,
       "discount_note": "~55% off (990 vs 2190 SEK)",
       "url": "https://www.elgiganten.se/search?q=862863",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 141 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 862863",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 134 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 862863",
       "category": "electronics",
       "image": null,
       "pricecheck": {
@@ -3510,7 +3484,33 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=14441489#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Xplora XGO2 mobilklocka för barn (svart)",
+      "shop": "Elgiganten",
+      "price_sek": 499,
+      "was_price_sek": 1109,
+      "discount_note": "~55% off (499 vs 1109 SEK)",
+      "url": "https://www.elgiganten.se/search?q=340681",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 151 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 340681",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "suspect",
+        "store_low_30d": 499,
+        "market_low_30d": 498,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-10-20",
+        "real_discount_pct": null,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=5743513#statistics",
+        "reason": "other_variant",
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3520,7 +3520,7 @@
       "was_price_sek": 14990,
       "discount_note": "~53% off (6990 vs 14990 SEK)",
       "url": "https://www.elgiganten.se/search?q=1041170",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 58 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1041170",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 59 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1041170",
       "category": "household",
       "image": null,
       "pricecheck": {
@@ -3536,17 +3536,121 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16030637#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "HyperX Cloud III gaming-headset (svart)",
+      "name": "Siemens iQ500 Tvättmaskin WG44G2ZADN (9kg)",
+      "shop": "Elgiganten",
+      "price_sek": 4995,
+      "was_price_sek": 9995,
+      "discount_note": "~50% off (4995 vs 9995 SEK)",
+      "url": "https://www.elgiganten.se/search?q=764467",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 52 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 764467",
+      "category": "household",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 9995,
+        "market_low_30d": 6499,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13628976#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator",
+      "shop": "Elgiganten",
+      "price_sek": 4990,
+      "was_price_sek": 9995,
+      "discount_note": "~50% off (4990 vs 9995 SEK)",
+      "url": "https://www.elgiganten.se/search?q=1044528",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 81 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1044528",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 9995,
+        "market_low_30d": 9995,
+        "pre_hike_price": 4790,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-12",
+        "sale_start": "2026-12-01",
+        "real_discount_pct": -4.2,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15763839#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung Galaxy Tab S10 FE+ WIFI surfplatta 8/128GB (grå)",
+      "shop": "Elgiganten",
+      "price_sek": 4490,
+      "was_price_sek": 8990,
+      "discount_note": "~50% off (4490 vs 8990 SEK)",
+      "url": "https://www.elgiganten.se/search?q=905436",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 28 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 905436",
+      "category": "computers",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 8990,
+        "market_low_30d": 4999,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 50.1,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14676767#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Bosch Serie 4 MAFD490B7",
+      "shop": "Elgiganten",
+      "price_sek": 1499,
+      "was_price_sek": 2999,
+      "discount_note": "~50% off (1499 vs 2999 SEK)",
+      "url": "https://www.elgiganten.se/search?q=1124555",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 61 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1124555",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 2999,
+        "market_low_30d": 2178,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=17067895#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "HyperX Cloud III gaming-headset (svart/röd)",
       "shop": "Elgiganten",
       "price_sek": 569,
       "was_price_sek": 1149,
       "discount_note": "~50% off (569 vs 1149 SEK)",
-      "url": "https://www.elgiganten.se/search?q=624213",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 31 dec; max 1 per customer; in stock in 57 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 624213",
+      "url": "https://www.elgiganten.se/search?q=624212",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 31 dec.; max 1 per customer; in stock in 69 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 624212",
       "category": "computers",
       "image": null,
       "pricecheck": {
@@ -3562,17 +3666,43 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=10922104#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator",
+      "name": "Electrolux 600 torktumlare EW6D4284O1 (8kg)",
       "shop": "Elgiganten",
-      "price_sek": 4990,
+      "price_sek": 4995,
       "was_price_sek": 9995,
-      "discount_note": "~50% off (4990 vs 9995 SEK)",
-      "url": "https://www.elgiganten.se/search?q=1044528",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 84 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1044528",
+      "discount_note": "~50% off (4995 vs 9995 SEK)",
+      "url": "https://www.elgiganten.se/search?q=1040254",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 0 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1040254",
+      "category": "household",
+      "image": null,
+      "pricecheck": {
+        "status": "ok",
+        "store_low_30d": 9995,
+        "market_low_30d": 6990,
+        "pre_hike_price": null,
+        "pre_hike_month": null,
+        "hike_date": null,
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 50.0,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=16109275#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "LG UltraGear 27G411 27'' FHD/IPS/144Hz (O/C)/1ms gamingskärm",
+      "shop": "Elgiganten",
+      "price_sek": 1790,
+      "was_price_sek": 3489,
+      "discount_note": "~49% off (1790 vs 3489 SEK)",
+      "url": "https://www.elgiganten.se/search?q=968899",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 60 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 968899",
       "category": "computers",
       "image": null,
       "pricecheck": {
@@ -3584,89 +3714,37 @@
         "hike_date": null,
         "sale_start": null,
         "real_discount_pct": null,
-        "confidence": "medium",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=18146581#statistics",
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15631153#statistics",
         "reason": "no_sale_start",
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Nespresso Vertuo Pop kaffemaskin av DeLonghi (svart)",
+      "name": "Samsung Galaxy Watch8 44mm BT (grafit)",
       "shop": "Elgiganten",
-      "price_sek": 699,
-      "was_price_sek": 1399,
-      "discount_note": "~50% off (699 vs 1399 SEK)",
-      "url": "https://www.elgiganten.se/search?q=538643",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 31 december; max 1 per customer; in stock in 65 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 538643",
-      "category": "household",
+      "price_sek": 1990,
+      "was_price_sek": 3890,
+      "discount_note": "~49% off (1990 vs 3890 SEK)",
+      "url": "https://www.elgiganten.se/search?q=942250",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 100 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 942250",
+      "category": "electronics",
       "image": null,
       "pricecheck": {
-        "status": "suspect",
-        "store_low_30d": 796,
-        "market_low_30d": 792,
+        "status": "ok",
+        "store_low_30d": 3887,
+        "market_low_30d": 2099,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-12-07",
-        "real_discount_pct": null,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 48.8,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14637825#statistics",
-        "reason": "other_variant",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=14886103#statistics",
+        "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Equip mini bordsvärmefläkt (vit)",
-      "shop": "Elgiganten",
-      "price_sek": 199,
-      "was_price_sek": 399,
-      "discount_note": "~50% off (199 vs 399 SEK)",
-      "url": "https://www.elgiganten.se/search?q=945782",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 77 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 945782",
-      "category": "household",
-      "image": null,
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": null,
-        "history_url": null,
-        "reason": "no_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Bosch Series 4 köksmaskin MUM5XW00 (vit)",
-      "shop": "Elgiganten",
-      "price_sek": 2299,
-      "was_price_sek": 4499,
-      "discount_note": "~49% off (2299 vs 4499 SEK)",
-      "url": "https://www.elgiganten.se/search?q=915235",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 58 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 915235",
-      "category": "household",
-      "image": null,
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "low",
-        "history_url": null,
-        "reason": "uncertain_match",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3676,7 +3754,7 @@
       "was_price_sek": 3395,
       "discount_note": "~47% off (1795 vs 3395 SEK)",
       "url": "https://www.elgiganten.se/search?q=776330",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 78 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 776330",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 71 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 776330",
       "category": "electronics",
       "image": null,
       "pricecheck": {
@@ -3692,33 +3770,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=13984621#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Roborock Qrevo 2 Pro robotdammsugare 25000 Pa (vit)",
-      "shop": "Elgiganten",
-      "price_sek": 3990,
-      "was_price_sek": 7490,
-      "discount_note": "~47% off (3990 vs 7490 SEK)",
-      "url": "https://www.elgiganten.se/search?q=1127852",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 81 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1127852",
-      "category": "household",
-      "image": null,
-      "pricecheck": {
-        "status": "ok",
-        "store_low_30d": 7490,
-        "market_low_30d": 3990,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 46.7,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16964950#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3728,127 +3780,127 @@
       "was_price_sek": 10995,
       "discount_note": "~46% off (5990 vs 10995 SEK)",
       "url": "https://www.elgiganten.se/search?q=1044856",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 67 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1044856",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 60 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1044856",
       "category": "computers",
       "image": null,
       "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
+        "status": "ok",
+        "store_low_30d": 10995,
+        "market_low_30d": 10995,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "medium",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=16959860#statistics",
-        "reason": "no_sale_start",
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 45.5,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=24482119#statistics",
+        "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "SodaStream Art kolsyremaskin paket 1013515770 (svart)",
+      "name": "Philips Lumea Prestige ljusbaserad hårborttagning BRI94500",
       "shop": "Elgiganten",
-      "price_sek": 999,
-      "was_price_sek": 1799,
-      "discount_note": "~44% off (999 vs 1799 SEK)",
-      "url": "https://www.elgiganten.se/search?q=1122603",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 76 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1122603",
+      "price_sek": 2999,
+      "was_price_sek": 5499,
+      "discount_note": "~45% off (2999 vs 5499 SEK)",
+      "url": "https://www.elgiganten.se/search?q=415210",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 71 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 415210",
+      "category": "electronics",
+      "image": null,
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 5499,
+        "market_low_30d": 3474,
+        "pre_hike_price": 3599,
+        "pre_hike_month": "september",
+        "hike_date": "2026-09-21",
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 16.7,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=5997540#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Ninja Dual Zone Air Fryer DZ300EU (Gun metal grå)",
+      "shop": "Elgiganten",
+      "price_sek": 1399,
+      "was_price_sek": 2499,
+      "discount_note": "~44% off (1399 vs 2499 SEK)",
+      "url": "https://www.elgiganten.se/search?q=919691",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 55 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 919691",
+      "category": "household",
+      "image": null,
+      "pricecheck": {
+        "status": "raised_before_sale",
+        "store_low_30d": 2499,
+        "market_low_30d": 1309,
+        "pre_hike_price": 1499,
+        "pre_hike_month": "oktober",
+        "hike_date": "2026-10-12",
+        "sale_start": "2026-12-01",
+        "real_discount_pct": 6.7,
+        "confidence": "high",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=18351045#statistics",
+        "reason": null,
+        "source": "prisjakt",
+        "checked_at": "2026-12-18T12:50:30+01:00"
+      }
+    },
+    {
+      "name": "Samsung 65\" The Frame QLED 4K Smart TV (2026)",
+      "shop": "Elgiganten",
+      "price_sek": 12989,
+      "was_price_sek": 22990,
+      "discount_note": "~44% off (12989 vs 22990 SEK)",
+      "url": "https://www.elgiganten.se/search?q=1082832",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec.; max 1 per customer; in stock in 76 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1082832",
       "category": "electronics",
       "image": null,
       "pricecheck": {
         "status": "ok",
-        "store_low_30d": 1799,
-        "market_low_30d": 859,
+        "store_low_30d": 22990,
+        "market_low_30d": 12990,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 44.5,
+        "sale_start": "2026-11-26",
+        "real_discount_pct": 43.5,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=7002873#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=13437967#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
-      "name": "Ninja Detect Power Pro blender TB201EU (silver/svart)",
+      "name": "Samsung Galaxy A37 5G smarttelefon 6/128GB (Charcoal)",
       "shop": "Elgiganten",
-      "price_sek": 999,
-      "was_price_sek": 1799,
-      "discount_note": "~44% off (999 vs 1799 SEK)",
-      "url": "https://www.elgiganten.se/search?q=919690",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 70 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 919690",
-      "category": "household",
+      "price_sek": 2990,
+      "was_price_sek": 5290,
+      "discount_note": "~43% off (2990 vs 5290 SEK)",
+      "url": "https://www.elgiganten.se/search?q=1059795",
+      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 115 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 1059795",
+      "category": "electronics",
       "image": null,
       "pricecheck": {
         "status": "ok",
-        "store_low_30d": 1799,
-        "market_low_30d": 1299,
+        "store_low_30d": 5290,
+        "market_low_30d": 3299,
         "pre_hike_price": null,
         "pre_hike_month": null,
         "hike_date": null,
-        "sale_start": "2026-12-01",
-        "real_discount_pct": 44.5,
+        "sale_start": "2026-11-30",
+        "real_discount_pct": 43.5,
         "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=14915699#statistics",
+        "history_url": "https://www.prisjakt.nu/produkt.php?p=15868385#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "Electrolux Clean 600 Dammsugare med påse EB61C4DB",
-      "shop": "Elgiganten",
-      "price_sek": 1395,
-      "was_price_sek": 2395,
-      "discount_note": "~42% off (1395 vs 2395 SEK)",
-      "url": "https://www.elgiganten.se/search?q=504570",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 december; max 1 per customer; in stock in 81 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 504570",
-      "category": "household",
-      "image": null,
-      "pricecheck": {
-        "status": "inflated",
-        "store_low_30d": 1399,
-        "market_low_30d": 1399,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": "2026-10-13",
-        "real_discount_pct": 0.3,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=7160399#statistics",
-        "reason": null,
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
-      }
-    },
-    {
-      "name": "NOS musmatta gaming (XXL)",
-      "shop": "Elgiganten",
-      "price_sek": 149,
-      "was_price_sek": 259,
-      "discount_note": "~42% off (149 vs 259 SEK)",
-      "url": "https://www.elgiganten.se/search?q=176898",
-      "caveat": "Elgiganten Aktuell kampanj / Super deal until torsdag 24 dec; max 1 per customer; in stock in 84 stores (online stock not verified); was = Elgiganten 'Tidigare pris'; link is a search for article 176898",
-      "category": "computers",
-      "image": null,
-      "pricecheck": {
-        "status": "unknown",
-        "store_low_30d": null,
-        "market_low_30d": null,
-        "pre_hike_price": null,
-        "pre_hike_month": null,
-        "hike_date": null,
-        "sale_start": null,
-        "real_discount_pct": null,
-        "confidence": "high",
-        "history_url": "https://www.prisjakt.nu/produkt.php?p=15044385#statistics",
-        "reason": "no_sale_start",
-        "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3858,7 +3910,7 @@
       "was_price_sek": 13990,
       "discount_note": "~31% off (9690 vs 13990 SEK)",
       "url": "https://www.power.se/tv-och-ljud/tv/samsung-75-4k-mini-led-tv-2026-tu75m72hbuxna/p-4266311/",
-      "caveat": "POWER price (campaign 30/11-20/12); web stock 30; TV watch pick",
+      "caveat": "POWER price (campaign 30/11-24/12); web stock 45; TV watch pick",
       "category": "electronics",
       "image": "images/pw-samsung-75-4k-mini-led-tv-2026-tu75m72hbuxna.jpg",
       "pricecheck": {
@@ -3874,7 +3926,7 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16541996#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     },
     {
@@ -3900,23 +3952,23 @@
         "history_url": "https://www.prisjakt.nu/produkt.php?p=16541996#statistics",
         "reason": null,
         "source": "prisjakt",
-        "checked_at": "2026-12-11T13:00:12+01:00"
+        "checked_at": "2026-12-18T12:50:30+01:00"
       }
     }
   ],
   "pricecheck": {
-    "checked_at": "2026-12-11T13:00:12+01:00",
+    "checked_at": "2026-12-18T12:50:30+01:00",
     "source": "Prisjakt prishistorik",
     "rule": "lägsta pris hos butiken 30 dagar före prissänkningen (3 % tolerans)",
     "counts": {
-      "unknown": 39,
-      "ok": 54,
-      "raised_before_sale": 38,
-      "suspect": 6,
-      "inflated": 13
+      "unknown": 41,
+      "ok": 64,
+      "raised_before_sale": 29,
+      "inflated": 11,
+      "suspect": 7
     },
-    "runtime_s": 404,
-    "requests": 506,
+    "runtime_s": 402,
+    "requests": 484,
     "cache_hits": 0
   }
 }
